@@ -1,0 +1,662 @@
+<!doctype html>
+<html lang="en" data-type="software" data-radius="soft" data-ground="sage" data-buttons="solid" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Muhammad Wima Fathurrahman: game designer for balancing and game economy</title>
+<meta name="description" content="Portfolio and CV of a game designer in Bandung who tunes payouts, difficulty and game economies, with a quest log, nine project levels and a playable balancing demo.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Muhammad Wima Fathurrahman: game designer for balancing and game economy">
+<meta property="og:description" content="Quest log, project levels, skill tree and a balancing demo. CV download on the first screen.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#1e2f23">
+<!-- <link rel="canonical" href="https://[the final domain]/"> : add once the site has its domain -->
+<meta name="site-kind" content="gaming">
+<meta name="page-type" content="software">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,400..600&family=Onest:wght@400..600&family=Martian+Mono:wght@400..500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/icons/icon.css">
+<style>
+:root {
+  /* Wima's palette: evergreen #1e2f23, hunter green #34623f, fern #607744, palm leaf #768948, golden bronze #b39c4d */
+  --p-bg: #1e2f23; --p-surface: #223929; --p-ink: #f1f0ea; --p-muted: #d1d3cb;
+  --p-accent: #b39c4d; --p-accent-ink: #1e2f23; --p-action: #b39c4d; --p-action-ink: #1e2f23;
+  --p-inv-bg: #f1f0ea; --p-inv-surface: #e0e1da; --p-inv-ink: #1e2f23; --p-inv-muted: #566257;
+  --p-inv-accent: #1e2f23; --p-inv-accent-ink: #f1f0ea; --p-inv-action: #1e2f23; --p-inv-action-ink: #f1f0ea;
+  --p-hunter: #34623f; --p-fern: #607744; --p-palm: #768948;
+  --font-display: "Anybody", system-ui, sans-serif;
+  --font-text: "Onest", system-ui, sans-serif;
+  --font-mono: "Martian Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --display-weight: 400;
+  --display-tracking: -0.02em;
+  --display-tracking-xl: -0.03em;
+  --display-stretch: 115%;
+  --ly-scale: 0.86;
+}
+</style>
+<link rel="stylesheet" href="assets/diagrams/diagram.css">
+<link rel="stylesheet" href="css/site.css">
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>try{var v=new URLSearchParams(location.search).get('view')||localStorage.getItem('wima-view');if(v==='cv')document.documentElement.dataset.view='cv'}catch(e){}</script>
+<script src="assets/backgrounds/backgrounds.js"></script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/liquid-type/moment.js">
+</head>
+<body>
+<!-- type: software (site-kind gaming): a game designer's portfolio and CV, built as a game
+     deal: hero product (the stage holds the player card), palette client colours (evergreen, hunter green, fern, palm leaf, golden bronze), type anybody, radius soft,
+          nav nav-mega, close close-type, footer footer-statement, rhythm space, buttons solid, mark initial, ground sage
+     moments: liquid-type on the statement section #rule. The second dealt moment (line-carries-colour) is left out:
+          the brief asks for one signature moment, the balancing demo in #toy, and line-carries-colour hides
+          text until the scroll passes it, which slows a recruiter down.
+     effect: none (the brief asks for no decorative gimmicks; the demo is the page's one live piece) -->
+
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Skip to content</a>
+    <a class="nav__logo" href="#top"><span class="mark mark--initial" aria-hidden="true">W</span>Wima</a>
+    <nav class="nav__links" aria-label="Main">
+      <div class="nav__item"><a class="nav__link" href="#quests">Quests</a></div>
+      <div class="nav__item">
+        <a class="nav__link" href="#levels">Levels <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            <div class="menu-col span-3">
+              <p class="t-label">Shipped games</p>
+              <a href="#levels" data-open-level="jokers">Joker’s Rebellion<span>Poker tower defence on itch.io</span></a>
+              <a href="#levels" data-open-level="abyss">Abyss Sweeper<span>Deep-sea minesweeping on itch.io</span></a>
+            </div>
+            <div class="menu-col span-3">
+              <p class="t-label">Systems and research</p>
+              <a href="#levels" data-open-level="lms">LMS gamification<span>MDA and ARCS, final project</span></a>
+              <a href="#levels" data-open-level="grind">Grind pacing study<span>Levelling curves taken apart</span></a>
+              <a href="#toy">Balancing demo<span>Tune seven games yourself</span></a>
+            </div>
+            <a class="menu-card span-3 start-10" href="#levels" data-open-level="jokers">
+              <div class="panel"><img class="frame__img" src="assets/work/jokers-rebellion.jpg" alt="Joker’s Rebellion board: card tiles linked into a straight flush on a hex map" loading="lazy" data-source="client" data-subject="Joker’s Rebellion gameplay"></div>
+              <span class="t-card">Joker’s Rebellion</span>
+              <span class="t-small muted">Cards placed as towers, linked into poker hands</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" href="#skills">Skills</a></div>
+      <div class="nav__item"><a class="nav__link" href="#research">Research</a></div>
+    </nav>
+    <div class="nav__actions">
+      <span class="xp-pill" aria-hidden="true"><span class="xp-pill__lv" data-xp-level>Lv 1</span><span class="xp-pill__bar"><i data-xp-fill></i></span></span>
+      <button class="nav__link view-toggle" type="button" data-view-toggle aria-pressed="false">Recruiter view</button>
+      <a class="btn btn--primary" href="assets/Muhammad-Wima-Fathurrahman-CV.pdf" download>Download CV</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO (product): head row, then the stage holding the player card -->
+  <section class="hero hero--product" id="player" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text hero__in">
+      <div class="hero__head">
+        <div>
+          <p class="hero-notice"><button class="skip-tut" type="button" data-view-toggle aria-pressed="false"><span class="skip-tut__sw" aria-hidden="true"></span><span data-view-label>Skip the tutorial: recruiter view, one page</span></button></p>
+          <h1 id="hero-h">Wima Fathurrahman, game designer</h1>
+          <p class="hero__lead">I balance game economies, payouts and difficulty. At Level Up! (Agate) since July 2024, I tune almost every project’s economy before client handover.</p>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="assets/Muhammad-Wima-Fathurrahman-CV.pdf" download>Download CV<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+          <a class="btn btn--secondary" href="mailto:mwima213@gmail.com?subject=Hello%20Wima">Email Wima</a>
+        </div>
+      </div>
+      <div class="hero__stage">
+        <div class="player" aria-label="Player card">
+          <div class="player__id">
+            <div class="player__avatar"><img src="assets/work/wima.png" alt="Pixel-art self-portrait of Wima in a dark blue jacket" width="512" height="442" fetchpriority="high" data-source="client" data-subject="Wima’s own pixel-art avatar"></div>
+            <div class="player__who">
+              <p class="player__name">Muhammad Wima Fathurrahman</p>
+              <p class="player__class">Game Designer · Balancing &amp; Economy</p>
+              <p class="player__loc">Bandung, Indonesia · open to Kuala Lumpur</p>
+            </div>
+          </div>
+          <dl class="player__stats">
+            <div><dt>Games curated for GAMESEED 2025</dt><dd>200+ <span>to a Top 40</span></dd></div>
+            <div><dt>Course modules written for JayJay</dt><dd>6</dd></div>
+            <div><dt>Student studios mentored at Gimersia</dt><dd>4 <span>3 reached the top 20</span></dd></div>
+            <div><dt>Research accepted</dt><dd>IHCI <span>2026, Valencia</span></dd></div>
+            <div><dt>GPA, Telkom University · ITB</dt><dd>3.71 <span>· 3.47</span></dd></div>
+            <div><dt>Game designer at Level Up! since</dt><dd>2024 <span>July, active</span></dd></div>
+          </dl>
+          <div class="player__xp">
+            <p class="player__lv"><span data-xp-level>Lv 1</span> <span class="muted" data-xp-text>0 of 390 XP</span></p>
+            <div class="xpbar" role="progressbar" aria-label="Exploration XP" aria-valuemin="0" aria-valuemax="390" aria-valuenow="0" data-xp-bar><i data-xp-fill></i></div>
+            <p class="player__hint">Open quests and levels to earn XP. Nothing is locked.</p>
+            <ul class="achievements" aria-label="Achievements">
+              <li data-ach="quests"><span class="ach__icon" aria-hidden="true"></span>Read three quests</li>
+              <li data-ach="levels"><span class="ach__icon" aria-hidden="true"></span>Opened every level</li>
+              <li data-ach="research"><span class="ach__icon" aria-hidden="true"></span>Read the research</li>
+              <li data-ach="balanced"><span class="ach__icon" aria-hidden="true"></span>Balanced the economy</li>
+              <li data-ach="evidence"><span class="ach__icon" aria-hidden="true"></span>Followed the evidence</li>
+            </ul>
+            <button class="link player__reset" type="button" data-xp-reset>Reset progress</button>
+            <p class="sr-only" role="status" data-xp-status></p>
+          </div>
+        </div>
+      </div>
+    </div></div>
+  </section>
+
+  <!-- QUEST LOG: work experience; one tab per role (click only), every objective in the DOM -->
+  <section class="section" id="quests" aria-labelledby="quests-h" data-xp-section>
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="quests-h">Quest log. <span class="muted">Seven roles, newest first.</span></h2>
+      </div>
+      <div class="quests grid">
+        <div class="quests__list span-5" role="tablist" aria-label="Roles" aria-orientation="vertical">
+          <button class="quest-tab" role="tab" id="qt-levelup" aria-controls="qp-levelup" aria-selected="true" data-quest="levelup"><span class="q-status q-status--active">Active</span><span class="quest-tab__role">Game Designer, Gamification Division</span><span class="quest-tab__org">Level Up! Powered by Agate · Jul 2024 to now</span></button>
+          <button class="quest-tab" role="tab" id="qt-jayjay" aria-controls="qp-jayjay" aria-selected="false" tabindex="-1" data-quest="jayjay"><span class="q-status">Done</span><span class="quest-tab__role">Game Design Teacher</span><span class="quest-tab__org">JayJay · Nov 2025 to Jan 2026</span></button>
+          <button class="quest-tab" role="tab" id="qt-gimersia" aria-controls="qp-gimersia" aria-selected="false" tabindex="-1" data-quest="gimersia"><span class="q-status">Done</span><span class="quest-tab__role">Game Design Mentor</span><span class="quest-tab__org">Gimersia · Nov 2025</span></button>
+          <button class="quest-tab" role="tab" id="qt-gameseed" aria-controls="qp-gameseed" aria-selected="false" tabindex="-1" data-quest="gameseed"><span class="q-status">Done</span><span class="quest-tab__role">Game Curator</span><span class="quest-tab__org">GAMESEED · 2025 and 2026</span></button>
+          <button class="quest-tab" role="tab" id="qt-kumagema" aria-controls="qp-kumagema" aria-selected="false" tabindex="-1" data-quest="kumagema"><span class="q-status">Done</span><span class="quest-tab__role">Freelance game design</span><span class="quest-tab__org">Kumagema · Jul 2025 to Jan 2026</span></button>
+          <button class="quest-tab" role="tab" id="qt-agate" aria-controls="qp-agate" aria-selected="false" tabindex="-1" data-quest="agate"><span class="q-status">Done</span><span class="quest-tab__role">Mentor, horror games in Unreal</span><span class="quest-tab__org">Agate Game Course · May to Jul 2025</span></button>
+          <button class="quest-tab" role="tab" id="qt-arsanesia" aria-controls="qp-arsanesia" aria-selected="false" tabindex="-1" data-quest="arsanesia"><span class="q-status">Done</span><span class="quest-tab__role">Game Design Intern</span><span class="quest-tab__org">Arsanesia · Jun to Dec 2023</span></button>
+        </div>
+
+        <div class="quests__panels span-7 start-6">
+          <article class="quest" role="tabpanel" id="qp-levelup" aria-labelledby="qt-levelup" tabindex="0">
+            <header class="quest__head"><img class="quest__logo" src="assets/work/levelup.png" alt="Level Up! logo" width="372" height="135" loading="lazy" data-source="client" data-subject="Level Up! logo"><p class="t-small muted">Bandung, Indonesia · Jul 2024 to now</p></header>
+            <h3>Balance the economy before every client handover</h3>
+            <ul class="objectives">
+              <li>Balanced the game economy of almost every project before client handover.</li>
+              <li>Developed balancing frameworks for ticket payouts, difficulty scaling and replayability.</li>
+              <li>Sped up pre-production with my gamification framework, published at IHCI 2026.</li>
+              <li>Worked on Vidio Arcade, Akedo Arcade Games, the Lenovo Legion Go S game showcase and a Netflix Stranger Things event game.</li>
+            </ul>
+            <p class="quest__more">Python simulations of 1,000+ runs keep scores inside a target of 30,000 to 100,000 points across seven Akedo games; five Vidio Arcade games were tuned for a fair return to player.</p>
+            <p class="quest__proves"><span class="t-label muted">Proves</span> <a class="chip" href="#skills" data-skill="balancing">Game balancing</a> <a class="chip" href="#skills" data-skill="economy">Economy design</a> <a class="chip" href="#toy">Try the demo</a></p>
+          </article>
+
+          <article class="quest" role="tabpanel" id="qp-jayjay" aria-labelledby="qt-jayjay" tabindex="0" hidden>
+            <header class="quest__head"><p class="t-small muted">Indonesia · Nov 2025 to Jan 2026</p></header>
+            <h3>Write a game design course for beginners</h3>
+            <ul class="objectives">
+              <li>Wrote 6 modules of the Game Concept Designer course: Intro to Game Design and Career Paths, Story, Systems and Mechanics, Balancing, Level Design, and UI/UX and 3C.</li>
+              <li>Made the material easy for complete beginners in game design to follow.</li>
+            </ul>
+            <p class="quest__proves"><span class="t-label muted">Proves</span> <a class="chip" href="#skills" data-skill="curriculum">Curriculum writing</a> <a class="chip" href="#skills" data-skill="3c">3C</a></p>
+          </article>
+
+          <article class="quest" role="tabpanel" id="qp-gimersia" aria-labelledby="qt-gimersia" tabindex="0" hidden>
+            <header class="quest__head"><p class="t-small muted">Indonesia · Nov 2025</p></header>
+            <h3>Mentor four student studios through an event</h3>
+            <ul class="objectives">
+              <li>Gave newcomer game developers feedback to improve the experience of their games.</li>
+              <li>Mentored 4 student studios, a first-person game, a Balatro-like, a horror game and a dungeon crawler, on systems, narrative and balancing.</li>
+              <li>Helped 3 of the 4 games reach the event’s top 20.</li>
+            </ul>
+            <p class="quest__proves"><span class="t-label muted">Proves</span> <a class="chip" href="#skills" data-skill="mentoring">Mentoring and curation</a> <a class="chip" href="#skills" data-skill="balancing">Game balancing</a></p>
+          </article>
+
+          <article class="quest" role="tabpanel" id="qp-gameseed" aria-labelledby="qt-gameseed" tabindex="0" hidden>
+            <header class="quest__head"><img class="quest__logo quest__logo--wide" src="assets/work/gameseed.jpg" alt="GAMESEED 2025 banner" width="1600" height="960" loading="lazy" data-source="client" data-subject="GAMESEED 2025 banner"><p class="t-small muted">Indonesia · 2025 and 2026</p></header>
+            <h3>Curate 200+ games down to a Top 40</h3>
+            <ul class="objectives">
+              <li>Narrowed 200+ submitted games down to a Top 40 in 2025, before the judges’ round.</li>
+              <li>Assessed each game’s design, wrote the teams what to improve and voted the strongest through.</li>
+            </ul>
+            <p class="quest__proves"><span class="t-label muted">Proves</span> <a class="chip" href="#skills" data-skill="mentoring">Mentoring and curation</a></p>
+          </article>
+
+          <article class="quest" role="tabpanel" id="qp-kumagema" aria-labelledby="qt-kumagema" tabindex="0" hidden>
+            <header class="quest__head"><img class="quest__logo quest__logo--sq" src="assets/work/kumagema.jpg" alt="Kumagema logo, a bear in a bow tie" width="1080" height="1080" loading="lazy" data-source="client" data-subject="Kumagema logo"><p class="t-small muted">Freelance · Jul 2025 to Jan 2026</p></header>
+            <h3>Ship two games from playtest feedback</h3>
+            <ul class="objectives">
+              <li>Iterated designs from player feedback at a game showcase and from playtests.</li>
+              <li>Shaped the UX to what each game and its players needed, one playtest at a time.</li>
+            </ul>
+            <p class="quest__proves"><span class="t-label muted">Shipped</span> <button class="chip" type="button" data-open-level="jokers">Joker’s Rebellion</button> <button class="chip" type="button" data-open-level="abyss">Abyss Sweeper</button></p>
+          </article>
+
+          <article class="quest" role="tabpanel" id="qp-agate" aria-labelledby="qt-agate" tabindex="0" hidden>
+            <header class="quest__head"><img class="quest__logo quest__logo--wide" src="assets/work/agate-course.png" alt="Agate Game Course logo" width="1378" height="500" loading="lazy" data-source="client" data-subject="Agate Game Course logo"><p class="t-small muted">Indonesia · May to Jul 2025</p></header>
+            <h3>Mentor “Membuat Game Horror dengan Unreal”</h3>
+            <ul class="objectives">
+              <li>Mentored students on level design, 3C setup and horror mechanics in Unreal Engine.</li>
+              <li>Ran workshops on layout testing, player flow and environmental storytelling through lighting and atmosphere.</li>
+              <li>Focused on hands-on building: flashlight systems, interactive puzzles and scripted events.</li>
+            </ul>
+            <p class="quest__proves"><span class="t-label muted">Proves</span> <a class="chip" href="#skills" data-skill="unreal">Unreal Engine</a> <a class="chip" href="#skills" data-skill="level">Level design</a> <a class="chip" href="#skills" data-skill="workshops">Workshops</a></p>
+          </article>
+
+          <article class="quest" role="tabpanel" id="qp-arsanesia" aria-labelledby="qt-arsanesia" tabindex="0" hidden>
+            <header class="quest__head"><img class="quest__logo quest__logo--wide" src="assets/work/arsanesia.jpg" alt="Arsanesia logo on a blue pattern" width="1600" height="650" loading="lazy" data-source="client" data-subject="Arsanesia logo"><p class="t-small muted">Indonesia · Jun to Dec 2023</p></header>
+            <h3>Pitch game concepts that win client deals</h3>
+            <ul class="objectives">
+              <li>Created game design concepts and pitch documents used to secure client deals.</li>
+              <li>Added balanced new features to a published game and researched market trends for one in development.</li>
+              <li>Learned how narrative contributes to the overall feel of a game.</li>
+            </ul>
+            <p class="quest__proves"><span class="t-label muted">Proves</span> <a class="chip" href="#skills" data-skill="pitch">Concept and pitch documents</a></p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEVEL SELECT: projects; two screens as two groups; each card opens its level view (a dialog) -->
+  <section class="section g2" id="levels" aria-labelledby="levels-h" data-xp-section>
+    <div class="wrap">
+      <div class="group">
+        <div class="section-head">
+          <h2 id="levels-h">Level select. <span class="muted">Nine projects, from shipped games to teardown studies.</span></h2>
+        </div>
+        <div class="grid levels levels--top">
+          <button class="card level span-4" type="button" data-open-level="jokers" aria-haspopup="dialog">
+            <span class="panel"><img class="frame__img" src="assets/work/jokers-rebellion.jpg" alt="Card tiles linked into a straight flush on a hex board" loading="lazy" data-source="client" data-subject="Joker’s Rebellion gameplay"></span>
+            <span class="level__meta"><span class="level__tag">Shipped · Kumagema</span><span class="level__done" data-level-done>Cleared</span></span>
+            <span class="level__title">Joker’s Rebellion</span>
+            <span class="level__line">Place cards as towers and link them into poker hands to stop the Rebels.</span>
+          </button>
+          <button class="card level span-4" type="button" data-open-level="abyss" aria-haspopup="dialog">
+            <span class="panel"><img class="frame__img" src="assets/work/abyss-sweeper.jpg" alt="Abyss Sweeper briefing mail on a green terminal screen" loading="lazy" data-source="client" data-subject="Abyss Sweeper screen"></span>
+            <span class="level__meta"><span class="level__tag">Shipped · Kumagema</span><span class="level__done" data-level-done>Cleared</span></span>
+            <span class="level__title">Abyss Sweeper</span>
+            <span class="level__line">Sweep mines in the abyssal zone, survive, and dive deeper to get home.</span>
+          </button>
+          <button class="card level span-4" type="button" data-open-level="lms" aria-haspopup="dialog">
+            <span class="panel"><img class="frame__img" src="assets/work/lms-cover.jpg" alt="Gamified LMS dashboard with daily login, leaderboard and weekly task" loading="lazy" data-source="client" data-subject="Gamified LMS design"></span>
+            <span class="level__meta"><span class="level__tag">Gamification · Final project</span><span class="level__done" data-level-done>Cleared</span></span>
+            <span class="level__title">Gamifying a learning platform</span>
+            <span class="level__line">Daily check-ins, weekly quests and badges built on MDA and ARCS.</span>
+          </button>
+        </div>
+      </div>
+      <div class="grid levels levels--rest">
+        <button class="card level level--sm span-4" type="button" data-open-level="grind" aria-haspopup="dialog">
+          <span class="panel"><img class="frame__img frame__img--contain" src="assets/work/grind-loop.png" alt="Core loop of grinding: roam, battle, level up" loading="lazy" data-source="client" data-subject="Wima’s grind loop chart"></span>
+          <span class="level__meta"><span class="level__tag">Deconstruct · 2022</span><span class="level__done" data-level-done>Cleared</span></span>
+          <span class="level__title">Grind pacing study</span>
+        </button>
+        <button class="card level level--sm span-4" type="button" data-open-level="rwa" aria-haspopup="dialog">
+          <span class="panel"><img class="frame__img frame__img--contain" src="assets/work/rwa-bhineda.jpg" alt="Rwa Bhineda logo: The world of Balance" loading="lazy" data-source="client" data-subject="Rwa Bhineda logo"></span>
+          <span class="level__meta"><span class="level__tag">Game design · Board game</span><span class="level__done" data-level-done>Cleared</span></span>
+          <span class="level__title">Rwa Bhineda</span>
+        </button>
+        <button class="card level level--sm span-4" type="button" data-open-level="wiwh" aria-haspopup="dialog">
+          <span class="panel"><img class="frame__img" src="assets/work/when-i-was-here.png" alt="When I Was Here title card with a seated figure" loading="lazy" data-source="client" data-subject="When I Was Here title card"></span>
+          <span class="level__meta"><span class="level__tag">Game design · First GDD</span><span class="level__done" data-level-done>Cleared</span></span>
+          <span class="level__title">When I Was Here</span>
+        </button>
+        <button class="card level level--sm span-4" type="button" data-open-level="wallet" aria-haspopup="dialog">
+          <span class="panel"><img class="frame__img" src="assets/work/allwallet.png" alt="All-Wallet title card" loading="lazy" data-source="client" data-subject="All-Wallet title card"></span>
+          <span class="level__meta"><span class="level__tag">UI/UX · Final project</span><span class="level__done" data-level-done>Cleared</span></span>
+          <span class="level__title">All-Wallet</span>
+        </button>
+        <button class="card level level--sm span-4" type="button" data-open-level="maze" aria-haspopup="dialog">
+          <span class="panel"><img class="frame__img frame__img--pixel" src="assets/work/maze-runner.jpg" alt="Maze Runner title screen with Start and Exit buttons" loading="lazy" data-source="client" data-subject="Maze Runner title screen"></span>
+          <span class="level__meta"><span class="level__tag">Game design · Game jam</span><span class="level__done" data-level-done>Cleared</span></span>
+          <span class="level__title">Maze Runner</span>
+        </button>
+        <button class="card level level--sm span-4" type="button" data-open-level="gwbw" aria-haspopup="dialog">
+          <span class="panel panel--type"><span class="panel__word" aria-hidden="true">One scene,<br>taken apart</span></span>
+          <span class="level__meta"><span class="level__tag">Deconstruct · 2021</span><span class="level__done" data-level-done>Cleared</span></span>
+          <span class="level__title">Gods Will Be Watching study</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATEMENT (dealt moment: liquid-type on the headline) -->
+  <section class="section statement" id="rule" aria-labelledby="rule-h" data-xp-section>
+    <div class="wrap">
+      <div class="rule" data-moment="liquid-type">
+        <h2 id="rule-h" class="mo-lt__type rule__type">Beautifully disguised math problems</h2>
+        <p class="rule__line t-lead">“In my mind, most games are just beautifully disguised math problems, and I love crunching numbers.” That is why balancing and game economy are the work I go after.</p>
+        <p class="rule__src t-small muted">From my CV summary</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SIGNATURE: the balancing demo -->
+  <section class="section" id="toy" aria-labelledby="toy-h" data-xp-section>
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="toy-h">Balancing demo. <span class="muted">Seven games, one score band to hit.</span></h2>
+      </div>
+      <div class="toy grid">
+        <form class="toy__controls span-5" aria-label="Balancing controls" onsubmit="return false">
+          <p class="toy__tag"><span class="t-label">Demo</span> A toy model with 1,000 simulated players. Not client data.</p>
+          <div class="slider">
+            <label for="t-base">Average points per game</label>
+            <output for="t-base" data-out="base">15,000</output>
+            <input id="t-base" type="range" min="2000" max="24000" step="500" value="15000" data-toy="base">
+          </div>
+          <div class="slider">
+            <label for="t-spread">Score spread between players</label>
+            <output for="t-spread" data-out="spread">50%</output>
+            <input id="t-spread" type="range" min="5" max="70" step="1" value="50" data-toy="spread">
+          </div>
+          <div class="slider">
+            <label for="t-hard">Hardest game pays less by</label>
+            <output for="t-hard" data-out="hard">40%</output>
+            <input id="t-hard" type="range" min="0" max="70" step="1" value="40" data-toy="hard">
+          </div>
+          <p class="toy__why t-small muted">The band comes from a real brief I balanced: 30,000 to 100,000 points across seven games.</p>
+        </form>
+        <div class="toy__out span-7 start-6">
+          <dl class="toy__read" aria-live="polite">
+            <div><dt>Players inside the band</dt><dd data-read="inband">0%</dd></div>
+            <div><dt>Median total</dt><dd data-read="median">0</dd></div>
+            <div><dt>Goal</dt><dd data-read="goal">90% or more</dd></div>
+          </dl>
+          <figure class="toy__chart">
+            <svg viewBox="0 0 640 300" role="img" aria-label="Histogram of total points for 1,000 simulated players" data-toy-chart>
+              <rect class="toy__band" x="0" y="0" width="0" height="270" data-toy-band></rect>
+              <g data-toy-bars></g>
+              <line class="toy__axis" x1="0" y1="270" x2="640" y2="270"></line>
+              <g class="toy__ticks"><text x="0" y="292">0</text><text x="96" y="292" text-anchor="middle">30k</text><text x="320" y="292" text-anchor="middle">100k</text><text x="640" y="292" text-anchor="end">200k points</text></g>
+            </svg>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILL TREE: cv.md Skills, four branches; each node links to the quests and levels that prove it -->
+  <section class="section" id="skills" aria-labelledby="skills-h" data-xp-section>
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="skills-h">Skill tree. <span class="muted">Every node links to the work that proves it.</span></h2>
+      </div>
+      <div class="tree grid">
+        <div class="branch branch--wide span-6">
+          <h3 class="branch__head">Design <span class="muted">8</span></h3>
+          <ul class="nodes nodes--two">
+            <li id="sk-balancing" class="node"><span class="node__name">Game balancing</span><span class="node__ev"><button type="button" data-goto-quest="levelup">Level Up!</button><button type="button" data-open-level="grind">Grind study</button><button type="button" data-goto-quest="gimersia">Gimersia</button></span></li>
+            <li id="sk-economy" class="node"><span class="node__name">Game economy design</span><span class="node__ev"><button type="button" data-goto-quest="levelup">Level Up!</button><a href="#toy">Demo</a></span></li>
+            <li id="sk-systems" class="node"><span class="node__name">Systems and mechanics</span><span class="node__ev"><button type="button" data-open-level="lms">LMS</button><button type="button" data-open-level="jokers">Joker’s Rebellion</button></span></li>
+            <li id="sk-difficulty" class="node"><span class="node__name">Difficulty scaling</span><span class="node__ev"><button type="button" data-goto-quest="levelup">Level Up!</button><button type="button" data-open-level="grind">Grind study</button></span></li>
+            <li id="sk-level" class="node"><span class="node__name">Level design</span><span class="node__ev"><button type="button" data-goto-quest="agate">Agate course</button><button type="button" data-open-level="maze">Maze Runner</button></span></li>
+            <li id="sk-3c" class="node"><span class="node__name">Player flow and 3C</span><span class="node__ev"><button type="button" data-goto-quest="agate">Agate course</button><button type="button" data-goto-quest="jayjay">JayJay</button></span></li>
+            <li id="sk-gamification" class="node"><span class="node__name">Gamification design</span><span class="node__ev"><button type="button" data-open-level="lms">LMS</button><a href="#research">IHCI 2026</a></span></li>
+            <li id="sk-pitch" class="node"><span class="node__name">Concept and pitch documents</span><span class="node__ev"><button type="button" data-goto-quest="arsanesia">Arsanesia</button><button type="button" data-open-level="wiwh">First GDD</button></span></li>
+          </ul>
+        </div>
+        <div class="branch span-3">
+          <h3 class="branch__head">Frameworks <span class="muted">4</span></h3>
+          <ul class="nodes">
+            <li class="node"><span class="node__name">MDA</span><span class="node__ev"><button type="button" data-open-level="lms">LMS</button><a href="#research">IHCI 2026</a></span></li>
+            <li class="node"><span class="node__name">Octalysis</span><span class="node__ev"><a href="#research">IHCI 2026</a></span></li>
+            <li class="node"><span class="node__name">Hexad</span><span class="node__ev"><a href="#research">IHCI 2026</a></span></li>
+            <li class="node"><span class="node__name">ARCS</span><span class="node__ev"><button type="button" data-open-level="lms">LMS</button></span></li>
+          </ul>
+          <h3 class="branch__head branch__head--sub">Engines <span class="muted">1</span></h3>
+          <ul class="nodes">
+            <li id="sk-unreal" class="node"><span class="node__name">Unreal Engine</span><span class="node__ev"><button type="button" data-goto-quest="agate">Agate course</button></span></li>
+          </ul>
+        </div>
+        <div class="branch span-3">
+          <h3 class="branch__head">Teaching <span class="muted">3</span></h3>
+          <ul class="nodes">
+            <li id="sk-curriculum" class="node"><span class="node__name">Curriculum writing</span><span class="node__ev"><button type="button" data-goto-quest="jayjay">JayJay</button></span></li>
+            <li id="sk-workshops" class="node"><span class="node__name">Workshops</span><span class="node__ev"><button type="button" data-goto-quest="agate">Agate course</button></span></li>
+            <li id="sk-mentoring" class="node"><span class="node__name">Jam and competition mentoring, curation</span><span class="node__ev"><button type="button" data-goto-quest="gimersia">Gimersia</button><button type="button" data-goto-quest="gameseed">GAMESEED</button></span></li>
+          </ul>
+          <h3 class="branch__head branch__head--sub">Languages <span class="muted">2</span></h3>
+          <ul class="nodes">
+            <li class="node"><span class="node__name">Indonesian, native</span></li>
+            <li class="node"><span class="node__name">English, professional</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESEARCH and EDUCATION: rows left, the framework fan-in diagram right -->
+  <section class="section" id="research" aria-labelledby="research-h" data-xp-section>
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="research-h">Research and education. <span class="muted">Gamification, studied twice.</span></h2>
+      </div>
+      <div class="grid research">
+        <div class="span-6 edu">
+          <article class="edu__item">
+            <p class="t-small muted">2024 to 2026 · GPA 3.47</p>
+            <h3>Bandung Institute of Technology (ITB)</h3>
+            <p>Graduate School of Electrical Engineering and Informatics. Research: a modular framework that combines MDA, Octalysis and the Hexad motivation model into one standard gamification structure. Accepted at IHCI 2026 in Valencia, Spain.</p>
+            <p class="t-small muted">Also studied game theory and programming, applied to game design.</p>
+          </article>
+          <article class="edu__item">
+            <p class="t-small muted">2019 to 2023 · GPA 3.71</p>
+            <h3>Telkom University</h3>
+            <p>Undergraduate in Informatics. Final project: gamification to lift student motivation in the university’s learning platform, using MDA with the ARCS motivation model.</p>
+            <p><button class="link" type="button" data-open-level="lms">Open the LMS level</button></p>
+          </article>
+        </div>
+        <div class="span-6 research__fig">
+          <div class="panel research__panel"><div class="dg" data-diagram><script type="application/json">{"layout":"fanin","alt":"MDA, Octalysis and the Hexad model feed one modular gamification framework, accepted at IHCI 2026.","sources":[{"label":"MDA","icon":"text:M","sub":"Mechanics, dynamics, aesthetics"},{"label":"Octalysis","icon":"text:O","sub":"Eight core drives"},{"label":"Hexad","icon":"text:H","sub":"Player types"}],"target":{"label":"Modular framework","icon":"text:W"},"then":{"label":"IHCI 2026","icon":"text:26","meta":"accepted"}}</script></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RECRUITER VIEW: the same content as one clean page; shown by the toggle, ?view=cv, and in print -->
+  <section class="cv" id="cv" aria-labelledby="cv-h" hidden>
+    <div class="wrap cv__wrap">
+      <div class="cv__bar">
+        <p class="t-label muted">Recruiter view</p>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="assets/Muhammad-Wima-Fathurrahman-CV.pdf" download>Download CV</a>
+          <button class="btn btn--secondary" type="button" data-print>Print this page</button>
+          <button class="btn btn--secondary" type="button" data-view-toggle aria-pressed="true">Back to the game view</button>
+        </div>
+      </div>
+      <header class="cv__head">
+        <h2 id="cv-h">Muhammad Wima Fathurrahman</h2>
+        <p class="cv__role">Game Designer · Balancing &amp; Economy</p>
+        <p>Bandung, Indonesia · mwima213@gmail.com · Portfolio: bit.ly/WeemaPortfolio</p>
+        <p class="muted">Authorized to work in Indonesia · Requires an employer-sponsored work pass for Malaysia · Willing to relocate to Kuala Lumpur</p>
+      </header>
+      <div class="cv__block">
+        <h3>Summary</h3>
+        <p>A game designer and researcher who loves exploring the systems behind great player experiences. I enjoy listening, experimenting, and turning ideas into mechanics that actually work. My main passion lies in game balancing and economy design because, in my mind, most games are just beautifully disguised math problems and I love crunching numbers.</p>
+      </div>
+      <div class="cv__block">
+        <h3>Work experience</h3>
+        <div class="cv__job"><h4>Game Designer, Gamification Division · Level Up! Powered by Agate, Bandung</h4><p class="muted">Jul 2024 to present</p>
+          <ul><li>Developed balancing frameworks for ticket payouts, difficulty scaling and replayability.</li><li>Balanced the game economy of almost every project before client handover.</li><li>Sped up pre-production with my gamification framework (published at IHCI 2026).</li><li>Worked on gamification projects: Vidio Arcade, Akedo Arcade Games, Lenovo Legion Go S game showcase, and a Netflix Stranger Things event game.</li></ul></div>
+        <div class="cv__job"><h4>Game Design Teacher · JayJay</h4><p class="muted">Nov 2025 to Jan 2026</p>
+          <ul><li>Wrote 6 modules of the Game Concept Designer course: Intro to Game Design &amp; Career Paths, Story, Systems &amp; Mechanics, Balancing, Level Design, and UI/UX &amp; 3C.</li><li>Made the material easy for complete beginners in game design to follow.</li></ul></div>
+        <div class="cv__job"><h4>Game Curator · GAMESEED</h4><p class="muted">2025, 2026</p>
+          <ul><li>Narrowed 200+ games down to a Top 40 in 2025.</li></ul></div>
+        <div class="cv__job"><h4>Game Design Mentor · Gimersia</h4><p class="muted">Nov 2025</p>
+          <ul><li>Gave feedback and improvements to newcomer game developers to improve the experience of their games.</li><li>Mentored 4 student studios (first-person game, Balatro-like game, horror game, dungeon crawler game) on systems, narrative and balancing.</li><li>Helped 3 of 4 games become top 20 games of the event.</li></ul></div>
+        <div class="cv__job"><h4>Mentor, “Membuat Game Horror dengan Unreal” · Agate Game Course</h4><p class="muted">May 2025 to Jul 2025</p>
+          <ul><li>Mentored students on level design, 3C setup, and horror mechanics development in Unreal Engine.</li><li>Delivered workshops on layout testing, player flow, and environmental storytelling through lighting and atmosphere.</li><li>Focused on hands-on implementation and best practices for immersive horror game creation.</li></ul></div>
+        <div class="cv__job"><h4>Freelance · Kumagema</h4><p class="muted">Jul 2025 to Jan 2026 (from the portfolio)</p>
+          <ul><li>Iterated designs from showcase and playtest feedback on Joker’s Rebellion and Abyss Sweeper, both on itch.io.</li></ul></div>
+        <div class="cv__job"><h4>Game Design Intern · Arsanesia</h4><p class="muted">Jun 2023 to Dec 2023</p>
+          <ul><li>Learned how to create a game design concept and a game pitching document to secure a deal with a client.</li><li>Started learning how narrative contributes to the overall feel of a game.</li></ul></div>
+      </div>
+      <div class="cv__block">
+        <h3>Selected projects</h3>
+        <ul class="cv__projects">
+          <li><b>Joker’s Rebellion</b>, spatial poker tower defence (Kumagema, itch.io)</li>
+          <li><b>Abyss Sweeper</b>, deep-sea minesweeping survival (Kumagema, itch.io)</li>
+          <li><b>Gamified LMS</b>, MDA with the ARCS model (Telkom University final project)</li>
+          <li><b>Grind pacing study</b>, levelling curves of two monster-taming RPGs compared (2022)</li>
+          <li><b>Rwa Bhineda</b>, board game rooted in Balinese culture, built in 3 months</li>
+          <li><b>When I Was Here</b>, first complete GDD (Agate bootcamp, 2021)</li>
+          <li><b>All-Wallet</b>, app concept tracking spending across e-wallets (UI/UX)</li>
+          <li><b>Maze Runner</b>, game-jam puzzle solved by rotating the level</li>
+          <li><b>Gods Will Be Watching</b>, first game deconstruction (2021)</li>
+        </ul>
+      </div>
+      <div class="cv__block">
+        <h3>Education</h3>
+        <div class="cv__job"><h4>Bandung Institute of Technology (ITB), Graduate School of Electrical Engineering and Informatics</h4><p class="muted">2024 to 2026 · GPA 3.47</p>
+          <ul><li>Game Theory &amp; Programming: explored game theory principles and their applications in game design.</li><li>Research on a modular framework for gamification integrating MDA, Octalysis and the Hexad motivational model to achieve a standardised gamification structure. Accepted at IHCI 2026, Valencia, Spain.</li></ul></div>
+        <div class="cv__job"><h4>Telkom University, Undergraduate in Informatics</h4><p class="muted">2019 to 2023 · GPA 3.71</p>
+          <ul><li>Researched and developed gamification to improve student motivation in using an LMS, with the MDA framework as the base model and the ARCS model for motivation.</li></ul></div>
+      </div>
+      <div class="cv__block cv__cols">
+        <div><h3>Publications</h3><p>Modular gamification framework integrating MDA, Octalysis and Hexad, accepted at IHCI 2026 (Valencia, Spain).</p></div>
+        <div><h3>Skills</h3>
+          <p><b>Design:</b> game balancing, game economy design, systems and mechanics design, difficulty scaling, level design, player flow, 3C, gamification design, game concept and pitch documents</p>
+          <p><b>Frameworks:</b> MDA, Octalysis, Hexad, ARCS · <b>Engines:</b> Unreal Engine</p>
+          <p><b>Teaching and mentoring:</b> curriculum writing, workshops, game jam and competition mentoring and curation</p>
+          <p><b>Languages:</b> Indonesian (native), English (professional)</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- LEVEL VIEWS: one dialog per project, built from its Notion page -->
+<dialog class="lv" id="lv-jokers" aria-labelledby="lv-jokers-h">
+  <div class="lv__in">
+    <header class="lv__head"><p class="level__tag">Shipped · Kumagema · Jul 2025 to Jan 2026</p><h2 id="lv-jokers-h">Joker’s Rebellion</h2><button class="lv__close" type="button" data-close aria-label="Close level">×</button></header>
+    <p class="lv__lead">A spatial poker tower defence game. Defend your base by placing cards to fend off invading Rebels, and link them into poker hands for combos that raise your damage.</p>
+    <div class="lv__media lv__media--two"><img src="assets/work/jokers-rebellion.jpg" alt="Hex tiles K, Q, J, 10 and 9 of hearts linked into a straight flush with a damage times 30 marker" loading="lazy" data-source="client" data-subject="Joker’s Rebellion gameplay"><img src="assets/work/jokers-rebellion-2.jpg" alt="A jester unit with a sword next to a 9 of spades card tile" loading="lazy" data-source="client" data-subject="Joker’s Rebellion gameplay"></div>
+    <dl class="lv__facts"><div><dt>Role</dt><dd>Freelance game design at Kumagema</dd></div><div><dt>Process</dt><dd>Iterated the design from player feedback at a game showcase and from playtests, and shaped the UX around what the game and its players needed.</dd></div></dl>
+    <p class="lv__links"><a class="btn btn--secondary" href="https://kumagemastudio.itch.io/jokers-rebellion" target="_blank" rel="noopener">Play it on itch.io</a> <a class="link" href="https://weema.notion.site/Kumagema-29cc98acc03b8070ac41d46e744f6b34" target="_blank" rel="noopener">Read the Notion page</a></p>
+  </div>
+</dialog>
+
+<dialog class="lv" id="lv-abyss" aria-labelledby="lv-abyss-h">
+  <div class="lv__in">
+    <header class="lv__head"><p class="level__tag">Shipped · Kumagema · Jul 2025 to Jan 2026</p><h2 id="lv-abyss-h">Abyss Sweeper</h2><button class="lv__close" type="button" data-close aria-label="Close level">×</button></header>
+    <p class="lv__lead">You are hired as a naval minesweeper and sent to sweep mines deep in the abyssal zone. Survive and dive deeper; only then can you go back home to your family.</p>
+    <div class="lv__media"><img src="assets/work/abyss-sweeper.jpg" alt="In-game briefing mail on a green terminal: sweep old mines, log weird stuff, keep the sub afloat" loading="lazy" data-source="client" data-subject="Abyss Sweeper screen"></div>
+    <dl class="lv__facts"><div><dt>Role</dt><dd>Freelance game design at Kumagema</dd></div><div><dt>Process</dt><dd>Playtest-led iteration, the same loop as Joker’s Rebellion: show the game, collect feedback, change the design.</dd></div></dl>
+    <p class="lv__links"><a class="btn btn--secondary" href="https://fishycrustysocks.itch.io/abysssweeper" target="_blank" rel="noopener">Play it on itch.io</a> <a class="link" href="https://weema.notion.site/Kumagema-29cc98acc03b8070ac41d46e744f6b34" target="_blank" rel="noopener">Read the Notion page</a></p>
+  </div>
+</dialog>
+
+<dialog class="lv" id="lv-lms" aria-labelledby="lv-lms-h">
+  <div class="lv__in">
+    <header class="lv__head"><p class="level__tag">Gamification · Telkom University final project</p><h2 id="lv-lms-h">Gamifying a learning platform with MDA and ARCS</h2><button class="lv__close" type="button" data-close aria-label="Close level">×</button></header>
+    <p class="lv__lead">Students at Telkom University used the learning management system but often did not finish their courses. I added gamification designed with the MDA framework and rooted in the ARCS motivation model (attention, relevance, confidence, satisfaction).</p>
+    <div class="lv__media"><img src="assets/work/lms-cover.jpg" alt="Gamified LMS dashboard: daily login, course overview, point leaderboard and weekly task" loading="lazy" data-source="client" data-subject="Gamified LMS design"></div>
+    <h3>Five features, each tied to a motivation</h3>
+    <ul class="lv__rows">
+      <li><b>Daily check-in.</b> Draws attention back every day and builds a login habit (ARCS: attention).</li>
+      <li><b>Leaderboard.</b> Counts only check-in and weekly-task points, so students with heavier semesters are not pushed down (satisfaction).</li>
+      <li><b>Weekly quest.</b> Clear unfinished tasks before Saturday 23:59; lets students who skip days catch up on the leaderboard.</li>
+      <li><b>Badges.</b> Beginner, Intermediate and Competent per course, to build confidence in what you have mastered.</li>
+      <li><b>Progression.</b> Course progress shown visually, made more relevant by the features above.</li>
+    </ul>
+    <h3>Core loop and flow</h3>
+    <p>Find a task, get it done, gain points. I simulated the mechanics and dynamics to check that every element connects to the others, with no element left without a rule.</p>
+    <div class="lv__media lv__media--two"><img class="is-chart" src="assets/work/lms-loop.jpg" alt="Core loop: looking for task, get the task done, gaining points" loading="lazy" data-source="client" data-subject="LMS core loop chart"><img class="is-chart" src="assets/work/lms-flow.png" alt="Gamification flow from daily check-in and tasks to leaderboard, badges and progression" loading="lazy" data-source="client" data-subject="LMS gamification flow"></div>
+    <p class="lv__links"><a class="link" href="https://weema.notion.site/The-Use-of-Gamification-for-Learning-Management-System-using-MDA-Framework-with-ARCS-Model-4358066aee6c4520b1e474e1a14d7cda" target="_blank" rel="noopener">Read the Notion page</a></p>
+  </div>
+</dialog>
+
+<dialog class="lv" id="lv-grind" aria-labelledby="lv-grind-h">
+  <div class="lv__in">
+    <header class="lv__head"><p class="level__tag">Deconstruct · 2022</p><h2 id="lv-grind-h">Why one monster-taming RPG is harder to grind</h2><button class="lv__close" type="button" data-close aria-label="Close level">×</button></header>
+    <p class="lv__lead">I played Temtem expecting the feel of Pokémon and found the grind harder. Both share one loop, roam, battle, level up, so I compared what drives levelling in each.</p>
+    <div class="lv__media"><img class="is-chart" src="assets/work/grind-loop.png" alt="Core loop of grinding: roam, battle, level up" loading="lazy" data-source="client" data-subject="Wima’s grind loop chart"></div>
+    <ul class="lv__rows">
+      <li><b>Experience to level 100.</b> Temtem needs 1,000,000 exp; Pokémon’s Charmander needs 1,640,000. Less exp, yet a slower grind.</li>
+      <li><b>Battle duration.</b> The stat gap between levels decides how fast a stronger monster beats a weaker one, and so how long each grinding fight lasts.</li>
+      <li><b>Stats.</b> I compared the starters’ base stats; Temtem adds stamina, which Pokémon does not have, so I also compared them without it.</li>
+    </ul>
+    <p class="lv__links"><a class="link" href="https://weema.notion.site/Pokemon-Temtem-8123a5287f524350954a05b97431445d" target="_blank" rel="noopener">Read the Notion page</a></p>
+  </div>
+</dialog>
+
+<dialog class="lv" id="lv-rwa" aria-labelledby="lv-rwa-h">
+  <div class="lv__in">
+    <header class="lv__head"><p class="level__tag">Game design · Board game</p><h2 id="lv-rwa-h">Rwa Bhineda</h2><button class="lv__close" type="button" data-close aria-label="Close level">×</button></header>
+    <p class="lv__lead">A board game rooted in Balinese culture: the player traverses the board with a new movement mechanic, avoiding traps while facing the boss.</p>
+    <div class="lv__media"><img src="assets/work/rwa-bhineda.jpg" alt="Rwa Bhineda logo: The world of Balance" loading="lazy" data-source="client" data-subject="Rwa Bhineda logo"></div>
+    <dl class="lv__facts"><div><dt>Context</dt><dd>My second game design, with a team new to game development and three months to finish, so I chose a board game.</dd></div><div><dt>Team feedback</dt><dd>Atthiya, the programmer: “the game balance is ok, core gameplay is good, the narrative is well, game mechanics is fine.” Some designed features were cut because the team could not build them in time.</dd></div><div><dt>Today I would</dt><dd>Make it a puzzle-platformer: play above or below the ground, gather each level’s objective, and let speedrunners skip ahead to the boss, Leak, at a cost.</dd></div></dl>
+    <p class="lv__links"><a class="link" href="https://weema.notion.site/Rwa-Bhineda-a35f3d8dff024ec285fc3095ba6fe3b1" target="_blank" rel="noopener">Read the Notion page</a></p>
+  </div>
+</dialog>
+
+<dialog class="lv" id="lv-wiwh" aria-labelledby="lv-wiwh-h">
+  <div class="lv__in">
+    <header class="lv__head"><p class="level__tag">Game design · First complete GDD · 2021</p><h2 id="lv-wiwh-h">When I Was Here</h2><button class="lv__close" type="button" data-close aria-label="Close level">×</button></header>
+    <p class="lv__lead">A witty visual novel with point-and-click minigames and unique boss-fight mechanics. My first complete game design document, written for the Agate Game Development Bootcamp in late 2021.</p>
+    <div class="lv__media"><img src="assets/work/when-i-was-here.png" alt="When I Was Here title card with a seated figure" loading="lazy" data-source="client" data-subject="When I Was Here title card"></div>
+    <p>Writing it taught me the basics of game design, which I applied straight into this document.</p>
+    <p class="lv__links"><a class="btn btn--secondary" href="https://weema.notion.site/Game-Design-3fb86a72182646a6b044991b5175354a" target="_blank" rel="noopener">Read the GDD</a> <a class="link" href="https://weema.notion.site/When-I-Was-Here-5f0057ca44ec4fe8ac2ea5092af5c605" target="_blank" rel="noopener">Read the Notion page</a></p>
+  </div>
+</dialog>
+
+<dialog class="lv" id="lv-wallet" aria-labelledby="lv-wallet-h">
+  <div class="lv__in">
+    <header class="lv__head"><p class="level__tag">UI/UX · Interaction Design final project</p><h2 id="lv-wallet-h">All-Wallet</h2><button class="lv__close" type="button" data-close aria-label="Close level">×</button></header>
+    <p class="lv__lead">People who use more than one e-wallet struggle to see their total spending. All-Wallet records expenses from every registered e-wallet in one place, without opening each app.</p>
+    <div class="lv__media"><img src="assets/work/allwallet.png" alt="All-Wallet title card: minimize your outcome by pack it" loading="lazy" data-source="client" data-subject="All-Wallet title card"></div>
+    <dl class="lv__facts"><div><dt>Users</dt><dd>E-wallet users with more than one e-wallet</dd></div><div><dt>Stakeholders</dt><dd>E-wallet providers such as GoPay, Dana and OVO, and their users</dd></div></dl>
+    <p class="lv__links"><a class="link" href="https://weema.notion.site/All-Wallet-64f43043fa4840e19e696185d3960e7f" target="_blank" rel="noopener">Read the Notion page</a></p>
+  </div>
+</dialog>
+
+<dialog class="lv" id="lv-maze" aria-labelledby="lv-maze-h">
+  <div class="lv__in">
+    <header class="lv__head"><p class="level__tag">Game design · Game jam</p><h2 id="lv-maze-h">Maze Runner</h2><button class="lv__close" type="button" data-close aria-label="Close level">×</button></header>
+    <p class="lv__lead">The jam’s theme: the player controls the environment, not the main character. I took a maze-chase idea and made you solve it by rotating the level, as a puzzle with a finish line, then raised the difficulty with invisible traps.</p>
+    <div class="lv__media lv__media--small"><img class="frame__img--pixel" src="assets/work/maze-runner.jpg" alt="Maze Runner title screen with Start and Exit buttons" loading="lazy" data-source="client" data-subject="Maze Runner title screen"></div>
+    <p class="lv__links"><a class="link" href="https://weema.notion.site/Maze-runner-44076567c151482a979ce57fa447e4df" target="_blank" rel="noopener">Read the Notion page and GDD</a></p>
+  </div>
+</dialog>
+
+<dialog class="lv" id="lv-gwbw" aria-labelledby="lv-gwbw-h">
+  <div class="lv__in">
+    <header class="lv__head"><p class="level__tag">Deconstruct · 2021</p><h2 id="lv-gwbw-h">Gods Will Be Watching study</h2><button class="lv__close" type="button" data-close aria-label="Close level">×</button></header>
+    <p class="lv__lead">My first game deconstruction: a single-player point-and-click adventure set in one scene. Written for the Agate Game Development Bootcamp in late 2021.</p>
+    <p>Taking it apart taught me how a GDD is built and gave me another way to look at a game.</p>
+    <p class="lv__links"><a class="btn btn--secondary" href="https://weema.notion.site/Game-Deconstruction-39003ff5c5f549408d7a4cde318fcdd6" target="_blank" rel="noopener">Read the deconstruction</a> <a class="link" href="https://weema.notion.site/Gods-Will-be-Watching-46a079ad05254ff682a24e7bc5e82ce5" target="_blank" rel="noopener">Read the Notion page</a></p>
+  </div>
+</dialog>
+
+<footer class="footer closing footer--statement" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--type">
+      <div class="section-head">
+        <h2 id="close-h">Take the CV with you</h2>
+        <p>The full CV as a PDF, three pages. For a role or a question, email me.</p>
+      </div>
+      <a class="btn btn--primary btn--xl btn--wide" href="assets/Muhammad-Wima-Fathurrahman-CV.pdf" download>Download CV<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo" href="#top"><span class="mark mark--initial" aria-hidden="true">W</span>Wima</a>
+          <p class="footer__lede">Game designer for balancing and game economy, Bandung.</p>
+        </div>
+        <div class="span-2 footer__col"><h3>Work</h3><ul><li><a href="#quests">Quest log</a></li><li><a href="#levels">Levels</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Skills</h3><ul><li><a href="#skills">Skill tree</a></li><li><a href="#toy">Demo</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Study</h3><ul><li><a href="#research">Research</a></li><li><a href="https://weema.notion.site/Muhammad-Wima-Fathurrahman-c645863e1e1a4d1ca575c07941d4277c" target="_blank" rel="noopener">Notion</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Contact</h3><ul><li><a href="mailto:mwima213@gmail.com?subject=Hello%20Wima">Email</a></li><li><button class="footer__btn" type="button" data-view-toggle aria-pressed="false">Recruiter view</button></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 Muhammad Wima Fathurrahman</span>
+        <span class="t-small muted">Game names and logos belong to their owners.</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+<script type="module" src="assets/diagrams/mount.js"></script>
+<script type="module" src="js/game.js"></script>
+</body>
+</html>
