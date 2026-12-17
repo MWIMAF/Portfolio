@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Muhammad Wima Fathurrahman: game designer for balancing and game economy</title>
-<meta name="description" content="Portfolio and CV of a game designer in Bandung who tunes payouts, difficulty and game economies, with a quest log, nine project levels and a playable balancing demo.">
+<meta name="description" content="Portfolio and CV of a game designer in Bandung who tunes payouts, difficulty and game economies, with a quest log, ten project levels and a playable balancing demo.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Muhammad Wima Fathurrahman: game designer for balancing and game economy">
 <meta property="og:description" content="Quest log, project levels, skill tree and a balancing demo. CV download on the first screen.">
@@ -72,7 +72,8 @@
         <div class="nav__menu">
           <div class="wrap grid">
             <div class="menu-col span-3">
-              <p class="t-label">Shipped games</p>
+              <p class="t-label">Games</p>
+              <a href="#levels" data-open-level="crowdbreaker">Crowdbreaker II<span>Tactics where live chat votes</span></a>
               <a href="#levels" data-open-level="jokers">Joker’s Rebellion<span>Poker tower defence on itch.io</span></a>
               <a href="#levels" data-open-level="abyss">Abyss Sweeper<span>Deep-sea minesweeping on itch.io</span></a>
             </div>
@@ -138,8 +139,8 @@
             <div><dt>Game designer at Level Up! since</dt><dd>2024 <span>July, active</span></dd></div>
           </dl>
           <div class="player__xp">
-            <p class="player__lv"><span data-xp-level>Lv 1</span> <span class="muted" data-xp-text>0 of 390 XP</span></p>
-            <div class="xpbar" role="progressbar" aria-label="Exploration XP" aria-valuemin="0" aria-valuemax="390" aria-valuenow="0" data-xp-bar><i data-xp-fill></i></div>
+            <p class="player__lv"><span data-xp-level>Lv 1</span> <span class="muted" data-xp-text>0 of 405 XP</span></p>
+            <div class="xpbar" role="progressbar" aria-label="Exploration XP" aria-valuemin="0" aria-valuemax="405" aria-valuenow="0" data-xp-bar><i data-xp-fill></i></div>
             <p class="player__hint">Open quests and levels to earn XP. Nothing is locked.</p>
             <ul class="achievements" aria-label="Achievements">
               <li data-ach="quests"><span class="ach__icon" aria-hidden="true"></span>Read three quests</li>
@@ -259,9 +260,17 @@
     <div class="wrap">
       <div class="group">
         <div class="section-head">
-          <h2 id="levels-h">Level select. <span class="muted">Nine projects, from shipped games to teardown studies.</span></h2>
+          <h2 id="levels-h">Level select. <span class="muted">Ten projects, from playable games to teardown studies.</span></h2>
         </div>
         <div class="grid levels levels--top">
+          <button class="card level level--wide" type="button" data-open-level="crowdbreaker" aria-haspopup="dialog">
+            <span class="panel"><img class="frame__img" src="assets/work/crowdbreaker-fight.png" alt="Crowdbreaker II boss fight: four heroes face the Mud King on an isometric board, with the turn order and chat on the right" width="1280" height="720" loading="lazy" data-source="client" data-subject="Crowdbreaker II gameplay"></span>
+            <span class="level__body">
+              <span class="level__meta"><span class="level__tag">Playable build 0.2 · Dec 2026</span><span class="level__done" data-level-done>Cleared</span></span>
+              <span class="level__title">Crowdbreaker II</span>
+              <span class="level__line">A turn-based tactics game for streamers. You play the fights; YouTube or Twitch chat votes on the bosses and the loot. Once per act, you can veto them.</span>
+            </span>
+          </button>
           <button class="card level span-4" type="button" data-open-level="jokers" aria-haspopup="dialog">
             <span class="panel"><img class="frame__img" src="assets/work/jokers-rebellion.jpg" alt="Card tiles linked into a straight flush on a hex board" loading="lazy" data-source="client" data-subject="Joker’s Rebellion gameplay"></span>
             <span class="level__meta"><span class="level__tag">Shipped · Kumagema</span><span class="level__done" data-level-done>Cleared</span></span>
@@ -385,7 +394,7 @@
           <ul class="nodes nodes--two">
             <li id="sk-balancing" class="node"><span class="node__name">Game balancing</span><span class="node__ev"><button type="button" data-goto-quest="levelup">Level Up!</button><button type="button" data-open-level="grind">Grind study</button><button type="button" data-goto-quest="gimersia">Gimersia</button></span></li>
             <li id="sk-economy" class="node"><span class="node__name">Game economy design</span><span class="node__ev"><button type="button" data-goto-quest="levelup">Level Up!</button><a href="#toy">Demo</a></span></li>
-            <li id="sk-systems" class="node"><span class="node__name">Systems and mechanics</span><span class="node__ev"><button type="button" data-open-level="lms">LMS</button><button type="button" data-open-level="jokers">Joker’s Rebellion</button></span></li>
+            <li id="sk-systems" class="node"><span class="node__name">Systems and mechanics</span><span class="node__ev"><button type="button" data-open-level="crowdbreaker">Crowdbreaker II</button><button type="button" data-open-level="lms">LMS</button><button type="button" data-open-level="jokers">Joker’s Rebellion</button></span></li>
             <li id="sk-difficulty" class="node"><span class="node__name">Difficulty scaling</span><span class="node__ev"><button type="button" data-goto-quest="levelup">Level Up!</button><button type="button" data-open-level="grind">Grind study</button></span></li>
             <li id="sk-level" class="node"><span class="node__name">Level design</span><span class="node__ev"><button type="button" data-goto-quest="agate">Agate course</button><button type="button" data-open-level="maze">Maze Runner</button></span></li>
             <li id="sk-3c" class="node"><span class="node__name">Player flow and 3C</span><span class="node__ev"><button type="button" data-goto-quest="agate">Agate course</button><button type="button" data-goto-quest="jayjay">JayJay</button></span></li>
@@ -492,15 +501,16 @@
       <div class="cv__block">
         <h3>Selected projects</h3>
         <ul class="cv__projects">
-          <li><b>Joker’s Rebellion</b>, spatial poker tower defence (Kumagema, itch.io)</li>
-          <li><b>Abyss Sweeper</b>, deep-sea minesweeping survival (Kumagema, itch.io)</li>
-          <li><b>Gamified LMS</b>, MDA with the ARCS model (Telkom University final project)</li>
-          <li><b>Grind pacing study</b>, levelling curves of two monster-taming RPGs compared (2022)</li>
-          <li><b>Rwa Bhineda</b>, board game rooted in Balinese culture, built in 3 months</li>
-          <li><b>When I Was Here</b>, first complete GDD (Agate bootcamp, 2021)</li>
-          <li><b>All-Wallet</b>, app concept tracking spending across e-wallets (UI/UX)</li>
-          <li><b>Maze Runner</b>, game-jam puzzle solved by rotating the level</li>
-          <li><b>Gods Will Be Watching</b>, first game deconstruction (2021)</li>
+          <li><button class="cv__open" type="button" data-open-level="crowdbreaker" aria-haspopup="dialog"><b>Crowdbreaker II</b>, turn-based tactics where YouTube or Twitch chat votes on bosses and rewards (solo project, playable build 0.2, Dec 2026)</button></li>
+          <li><button class="cv__open" type="button" data-open-level="jokers" aria-haspopup="dialog"><b>Joker’s Rebellion</b>, spatial poker tower defence (Kumagema, itch.io)</button></li>
+          <li><button class="cv__open" type="button" data-open-level="abyss" aria-haspopup="dialog"><b>Abyss Sweeper</b>, deep-sea minesweeping survival (Kumagema, itch.io)</button></li>
+          <li><button class="cv__open" type="button" data-open-level="lms" aria-haspopup="dialog"><b>Gamified LMS</b>, MDA with the ARCS model (Telkom University final project)</button></li>
+          <li><button class="cv__open" type="button" data-open-level="grind" aria-haspopup="dialog"><b>Grind pacing study</b>, levelling curves of two monster-taming RPGs compared (2022)</button></li>
+          <li><button class="cv__open" type="button" data-open-level="rwa" aria-haspopup="dialog"><b>Rwa Bhineda</b>, board game rooted in Balinese culture, built in 3 months</button></li>
+          <li><button class="cv__open" type="button" data-open-level="wiwh" aria-haspopup="dialog"><b>When I Was Here</b>, first complete GDD (Agate bootcamp, 2021)</button></li>
+          <li><button class="cv__open" type="button" data-open-level="wallet" aria-haspopup="dialog"><b>All-Wallet</b>, app concept tracking spending across e-wallets (UI/UX)</button></li>
+          <li><button class="cv__open" type="button" data-open-level="maze" aria-haspopup="dialog"><b>Maze Runner</b>, game-jam puzzle solved by rotating the level</button></li>
+          <li><button class="cv__open" type="button" data-open-level="gwbw" aria-haspopup="dialog"><b>Gods Will Be Watching</b>, first game deconstruction (2021)</button></li>
         </ul>
       </div>
       <div class="cv__block">
@@ -523,11 +533,30 @@
 </main>
 
 <!-- LEVEL VIEWS: one dialog per project, built from its Notion page -->
+<dialog class="lv" id="lv-crowdbreaker" aria-labelledby="lv-crowdbreaker-h">
+  <div class="lv__in">
+    <header class="lv__head"><p class="level__tag">Playable build 0.2 · Dec 2026</p><h2 id="lv-crowdbreaker-h">Crowdbreaker II</h2><button class="lv__close" type="button" data-close aria-label="Close level">×</button></header>
+    <p class="lv__lead">A turn-based tactics game made to be streamed. You move a party of heroes across an isometric board; your YouTube or Twitch chat votes on which boss ends each act and what you earn along the way.</p>
+    <div class="lv__media"><img src="assets/work/crowdbreaker-fight.png" alt="Boss fight against the Mud King: blue tiles show where the Archer can move, and the turn order by speed sits on the right" width="1280" height="720" loading="lazy" data-source="client" data-subject="Crowdbreaker II gameplay"></div>
+    <dl class="lv__facts"><div><dt>Role</dt><dd>Solo project, made with support from Claude</dd></div><div><dt>The question behind it</dt><dd>When enemies act in speed order, is every fight a real decision? And when chat picks the bosses and rewards, does the run feel shared?</dd></div></dl>
+    <h3>How chat gets power without taking over</h3>
+    <div class="lv__media"><img src="assets/work/crowdbreaker-vote.png" alt="Act 1 boss vote: Ironhide at threat 4 with 50%, Lantern Witch at threat 3 with 33%, Mud King at threat 1 with 17%, and 13 seconds left" width="1280" height="720" loading="lazy" data-source="client" data-subject="Crowdbreaker II boss vote"></div>
+    <ul class="lv__rows">
+      <li><b>Threat rating.</b> Each of the three acts opens with a vote between three bosses. A number shows how badly each one counters your current party, so chat knows when it is being cruel.</li>
+      <li><b>Bosses with a weakness.</b> Ironhide punishes melee front-liners but falls to backstabs, ranged attacks and fire. The Lantern Witch punishes grouped heroes, but a hit up close cancels her next blast.</li>
+      <li><b>One veto per act.</b> You can overrule any boss or reward vote, but only once before the next act.</li>
+      <li><b>A vote that always ends.</b> Live votes run for 30 seconds. If the chat connection drops, simulated viewers finish the vote and the run carries on.</li>
+    </ul>
+    <dl class="lv__facts"><div><dt>Build</dt><dd>Made in Unity. Reads YouTube and Twitch chat, or runs with 5, 50 or 500 simulated viewers, so you can try it without streaming.</dd></div><div><dt>To play</dt><dd>Download the whole “Crowdbreaker 0-2” folder, then open CrowdbreakerII.exe on Windows.</dd></div></dl>
+    <p class="lv__links"><a class="btn btn--secondary" href="https://drive.google.com/drive/folders/1kH2Jp9tAazBmB19sf1Lf3BWSlhLoERfM?usp=sharing" target="_blank" rel="noopener">Get the Windows build</a> <a class="link" href="https://drive.google.com/file/d/1BisRl0gDFlnLAbck42VGDmfmCtnpPwmH/view" target="_blank" rel="noopener">Read the streamer guide</a></p>
+  </div>
+</dialog>
+
 <dialog class="lv" id="lv-jokers" aria-labelledby="lv-jokers-h">
   <div class="lv__in">
     <header class="lv__head"><p class="level__tag">Shipped · Kumagema · Jul 2025 to Jan 2026</p><h2 id="lv-jokers-h">Joker’s Rebellion</h2><button class="lv__close" type="button" data-close aria-label="Close level">×</button></header>
     <p class="lv__lead">A spatial poker tower defence game. Defend your base by placing cards to fend off invading Rebels, and link them into poker hands for combos that raise your damage.</p>
-    <div class="lv__media lv__media--two"><img src="assets/work/jokers-rebellion.jpg" alt="Hex tiles K, Q, J, 10 and 9 of hearts linked into a straight flush with a damage times 30 marker" loading="lazy" data-source="client" data-subject="Joker’s Rebellion gameplay"><img src="assets/work/jokers-rebellion-2.jpg" alt="A jester unit with a sword next to a 9 of spades card tile" loading="lazy" data-source="client" data-subject="Joker’s Rebellion gameplay"></div>
+    <div class="lv__media lv__media--two"><img width="794" height="558" src="assets/work/jokers-rebellion.jpg" alt="Hex tiles K, Q, J, 10 and 9 of hearts linked into a straight flush with a damage times 30 marker" loading="lazy" data-source="client" data-subject="Joker’s Rebellion gameplay"><img width="794" height="531" src="assets/work/jokers-rebellion-2.jpg" alt="A jester unit with a sword next to a 9 of spades card tile" loading="lazy" data-source="client" data-subject="Joker’s Rebellion gameplay"></div>
     <dl class="lv__facts"><div><dt>Role</dt><dd>Freelance game design at Kumagema</dd></div><div><dt>Process</dt><dd>Iterated the design from player feedback at a game showcase and from playtests, and shaped the UX around what the game and its players needed.</dd></div></dl>
     <p class="lv__links"><a class="btn btn--secondary" href="https://kumagemastudio.itch.io/jokers-rebellion" target="_blank" rel="noopener">Play it on itch.io</a> <a class="link" href="https://weema.notion.site/Kumagema-29cc98acc03b8070ac41d46e744f6b34" target="_blank" rel="noopener">Read the Notion page</a></p>
   </div>
@@ -537,7 +566,7 @@
   <div class="lv__in">
     <header class="lv__head"><p class="level__tag">Shipped · Kumagema · Jul 2025 to Jan 2026</p><h2 id="lv-abyss-h">Abyss Sweeper</h2><button class="lv__close" type="button" data-close aria-label="Close level">×</button></header>
     <p class="lv__lead">You are hired as a naval minesweeper and sent to sweep mines deep in the abyssal zone. Survive and dive deeper; only then can you go back home to your family.</p>
-    <div class="lv__media"><img src="assets/work/abyss-sweeper.jpg" alt="In-game briefing mail on a green terminal: sweep old mines, log weird stuff, keep the sub afloat" loading="lazy" data-source="client" data-subject="Abyss Sweeper screen"></div>
+    <div class="lv__media"><img width="899" height="1008" src="assets/work/abyss-sweeper.jpg" alt="In-game briefing mail on a green terminal: sweep old mines, log weird stuff, keep the sub afloat" loading="lazy" data-source="client" data-subject="Abyss Sweeper screen"></div>
     <dl class="lv__facts"><div><dt>Role</dt><dd>Freelance game design at Kumagema</dd></div><div><dt>Process</dt><dd>Playtest-led iteration, the same loop as Joker’s Rebellion: show the game, collect feedback, change the design.</dd></div></dl>
     <p class="lv__links"><a class="btn btn--secondary" href="https://fishycrustysocks.itch.io/abysssweeper" target="_blank" rel="noopener">Play it on itch.io</a> <a class="link" href="https://weema.notion.site/Kumagema-29cc98acc03b8070ac41d46e744f6b34" target="_blank" rel="noopener">Read the Notion page</a></p>
   </div>
@@ -547,7 +576,7 @@
   <div class="lv__in">
     <header class="lv__head"><p class="level__tag">Gamification · Telkom University final project</p><h2 id="lv-lms-h">Gamifying a learning platform with MDA and ARCS</h2><button class="lv__close" type="button" data-close aria-label="Close level">×</button></header>
     <p class="lv__lead">Students at Telkom University used the learning management system but often did not finish their courses. I added gamification designed with the MDA framework and rooted in the ARCS motivation model (attention, relevance, confidence, satisfaction).</p>
-    <div class="lv__media"><img src="assets/work/lms-cover.jpg" alt="Gamified LMS dashboard: daily login, course overview, point leaderboard and weekly task" loading="lazy" data-source="client" data-subject="Gamified LMS design"></div>
+    <div class="lv__media"><img width="1440" height="1023" src="assets/work/lms-cover.jpg" alt="Gamified LMS dashboard: daily login, course overview, point leaderboard and weekly task" loading="lazy" data-source="client" data-subject="Gamified LMS design"></div>
     <h3>Five features, each tied to a motivation</h3>
     <ul class="lv__rows">
       <li><b>Daily check-in.</b> Draws attention back every day and builds a login habit (ARCS: attention).</li>
@@ -558,7 +587,9 @@
     </ul>
     <h3>Core loop and flow</h3>
     <p>Find a task, get it done, gain points. I simulated the mechanics and dynamics to check that every element connects to the others, with no element left without a rule.</p>
-    <div class="lv__media lv__media--two"><img class="is-chart" src="assets/work/lms-loop.jpg" alt="Core loop: looking for task, get the task done, gaining points" loading="lazy" data-source="client" data-subject="LMS core loop chart"><img class="is-chart" src="assets/work/lms-flow.png" alt="Gamification flow from daily check-in and tasks to leaderboard, badges and progression" loading="lazy" data-source="client" data-subject="LMS gamification flow"></div>
+    <div class="lv__media lv__media--two"><img class="is-chart" width="1600" height="1078" src="assets/work/lms-loop.jpg" alt="Core loop: looking for task, get the task done, gaining points" loading="lazy" data-source="client" data-subject="LMS core loop chart"><img class="is-chart" width="820" height="1234" src="assets/work/lms-flow.png" alt="Gamification flow from daily check-in and tasks to leaderboard, badges and progression" loading="lazy" data-source="client" data-subject="LMS gamification flow"></div>
+    <h3>Did it work?</h3>
+    <p>In testing, every participant finished the assigned tasks without significant obstacles. I also compared the platform before and after gamification with the Technology Acceptance Model: ease of use, usefulness and attitude all went up, by 0.8 on average.</p>
     <p class="lv__links"><a class="link" href="https://weema.notion.site/The-Use-of-Gamification-for-Learning-Management-System-using-MDA-Framework-with-ARCS-Model-4358066aee6c4520b1e474e1a14d7cda" target="_blank" rel="noopener">Read the Notion page</a></p>
   </div>
 </dialog>
@@ -567,11 +598,19 @@
   <div class="lv__in">
     <header class="lv__head"><p class="level__tag">Deconstruct · 2022</p><h2 id="lv-grind-h">Why one monster-taming RPG is harder to grind</h2><button class="lv__close" type="button" data-close aria-label="Close level">×</button></header>
     <p class="lv__lead">I played Temtem expecting the feel of Pokémon and found the grind harder. Both share one loop, roam, battle, level up, so I compared what drives levelling in each.</p>
-    <div class="lv__media"><img class="is-chart" src="assets/work/grind-loop.png" alt="Core loop of grinding: roam, battle, level up" loading="lazy" data-source="client" data-subject="Wima’s grind loop chart"></div>
+    <div class="lv__media"><img class="is-chart" width="1248" height="896" src="assets/work/grind-loop.png" alt="Core loop of grinding: roam, battle, level up" loading="lazy" data-source="client" data-subject="Wima’s grind loop chart"></div>
     <ul class="lv__rows">
       <li><b>Experience to level 100.</b> Temtem needs 1,000,000 exp; Pokémon’s Charmander needs 1,640,000. Less exp, yet a slower grind.</li>
       <li><b>Battle duration.</b> The stat gap between levels decides how fast a stronger monster beats a weaker one, and so how long each grinding fight lasts.</li>
       <li><b>Stats.</b> I compared the starters’ base stats; Temtem adds stamina, which Pokémon does not have, so I also compared them without it.</li>
+      <li><b>Evolution.</b> First forms start with equal base stats, but Pokémon’s second forms end up about 50 points ahead and its third forms about 130. Temtem also asks for more: a Houchic caught at level 20 evolves at 49, then again at 73.</li>
+    </ul>
+    <h3>The answer: the reward does not match the grind</h3>
+    <p>Pokémon asks for more exp but pays it back with a big jump in power. Temtem’s evolutions take longer and change less, so the effort feels unrewarded. To keep Temtem’s own exp curve, I would:</p>
+    <ul class="lv__rows">
+      <li>Raise the base stats gained at each evolution.</li>
+      <li>Slow the stat growth per level, so evolving is the moment that counts.</li>
+      <li>Give each starter signature moves, a reason to keep levelling it.</li>
     </ul>
     <p class="lv__links"><a class="link" href="https://weema.notion.site/Pokemon-Temtem-8123a5287f524350954a05b97431445d" target="_blank" rel="noopener">Read the Notion page</a></p>
   </div>
@@ -581,9 +620,9 @@
   <div class="lv__in">
     <header class="lv__head"><p class="level__tag">Game design · Board game</p><h2 id="lv-rwa-h">Rwa Bhineda</h2><button class="lv__close" type="button" data-close aria-label="Close level">×</button></header>
     <p class="lv__lead">A board game rooted in Balinese culture: the player traverses the board with a new movement mechanic, avoiding traps while facing the boss.</p>
-    <div class="lv__media"><img src="assets/work/rwa-bhineda.jpg" alt="Rwa Bhineda logo: The world of Balance" loading="lazy" data-source="client" data-subject="Rwa Bhineda logo"></div>
-    <dl class="lv__facts"><div><dt>Context</dt><dd>My second game design, with a team new to game development and three months to finish, so I chose a board game.</dd></div><div><dt>Team feedback</dt><dd>Atthiya, the programmer: “the game balance is ok, core gameplay is good, the narrative is well, game mechanics is fine.” Some designed features were cut because the team could not build them in time.</dd></div><div><dt>Today I would</dt><dd>Make it a puzzle-platformer: play above or below the ground, gather each level’s objective, and let speedrunners skip ahead to the boss, Leak, at a cost.</dd></div></dl>
-    <p class="lv__links"><a class="link" href="https://weema.notion.site/Rwa-Bhineda-a35f3d8dff024ec285fc3095ba6fe3b1" target="_blank" rel="noopener">Read the Notion page</a></p>
+    <div class="lv__media"><img width="1600" height="900" src="assets/work/rwa-bhineda.jpg" alt="Rwa Bhineda logo: The world of Balance" loading="lazy" data-source="client" data-subject="Rwa Bhineda logo"></div>
+    <dl class="lv__facts"><div><dt>Context</dt><dd>My second game design, with a team new to game development and three months to finish, so I chose a board game. Built in Unity, October 2021 to January 2022.</dd></div><div><dt>What I did</dt><dd>Surveyed players on what they expected from the game, designed the new board movement, and checked every extra feature against the core one so it stayed the focus.</dd></div><div><dt>Team feedback</dt><dd>Atthiya, the programmer: “the game balance is ok, core gameplay is good, the narrative is well, game mechanics is fine.” Some designed features were cut because the team could not build them in time.</dd></div><div><dt>Today I would</dt><dd>Make it a puzzle-platformer: play above or below the ground, gather each level’s objective, and let speedrunners skip ahead to the boss, Leak, at a cost.</dd></div></dl>
+    <p class="lv__links"><a class="btn btn--secondary" href="https://atthiyya.itch.io/17-rwa-bhineda" target="_blank" rel="noopener">See it on itch.io</a> <a class="link" href="https://weema.notion.site/Rwa-Bhineda-a35f3d8dff024ec285fc3095ba6fe3b1" target="_blank" rel="noopener">Read the Notion page</a></p>
   </div>
 </dialog>
 
@@ -591,7 +630,12 @@
   <div class="lv__in">
     <header class="lv__head"><p class="level__tag">Game design · First complete GDD · 2021</p><h2 id="lv-wiwh-h">When I Was Here</h2><button class="lv__close" type="button" data-close aria-label="Close level">×</button></header>
     <p class="lv__lead">A witty visual novel with point-and-click minigames and unique boss-fight mechanics. My first complete game design document, written for the Agate Game Development Bootcamp in late 2021.</p>
-    <div class="lv__media"><img src="assets/work/when-i-was-here.png" alt="When I Was Here title card with a seated figure" loading="lazy" data-source="client" data-subject="When I Was Here title card"></div>
+    <div class="lv__media"><img width="1133" height="744" src="assets/work/when-i-was-here.png" alt="When I Was Here title card with a seated figure" loading="lazy" data-source="client" data-subject="When I Was Here title card"></div>
+    <ul class="lv__rows">
+      <li><b>The loop.</b> Four parts feed each other: choosing a story path, minigames, boss fights and the new story they open up.</li>
+      <li><b>Why keep playing.</b> Items make the next fight easier, but the real pull is finding new story on the way to the true ending.</li>
+      <li><b>What the document covers.</b> Core loop, mechanics, level design, wireframes, screen flow, player personas and 3C (character, camera, controls).</li>
+    </ul>
     <p>Writing it taught me the basics of game design, which I applied straight into this document.</p>
     <p class="lv__links"><a class="btn btn--secondary" href="https://weema.notion.site/Game-Design-3fb86a72182646a6b044991b5175354a" target="_blank" rel="noopener">Read the GDD</a> <a class="link" href="https://weema.notion.site/When-I-Was-Here-5f0057ca44ec4fe8ac2ea5092af5c605" target="_blank" rel="noopener">Read the Notion page</a></p>
   </div>
@@ -601,8 +645,8 @@
   <div class="lv__in">
     <header class="lv__head"><p class="level__tag">UI/UX · Interaction Design final project</p><h2 id="lv-wallet-h">All-Wallet</h2><button class="lv__close" type="button" data-close aria-label="Close level">×</button></header>
     <p class="lv__lead">People who use more than one e-wallet struggle to see their total spending. All-Wallet records expenses from every registered e-wallet in one place, without opening each app.</p>
-    <div class="lv__media"><img src="assets/work/allwallet.png" alt="All-Wallet title card: minimize your outcome by pack it" loading="lazy" data-source="client" data-subject="All-Wallet title card"></div>
-    <dl class="lv__facts"><div><dt>Users</dt><dd>E-wallet users with more than one e-wallet</dd></div><div><dt>Stakeholders</dt><dd>E-wallet providers such as GoPay, Dana and OVO, and their users</dd></div></dl>
+    <div class="lv__media"><img width="1126" height="844" src="assets/work/allwallet.png" alt="All-Wallet title card: minimize your outcome by pack it" loading="lazy" data-source="client" data-subject="All-Wallet title card"></div>
+    <dl class="lv__facts"><div><dt>Users</dt><dd>E-wallet users with more than one e-wallet</dd></div><div><dt>Stakeholders</dt><dd>E-wallet providers such as GoPay, Dana and OVO, and their users</dd></div><div><dt>What success looks like</dt><dd>People can manage spending across all their e-wallets and stop going over budget.</dd></div></dl>
     <p class="lv__links"><a class="link" href="https://weema.notion.site/All-Wallet-64f43043fa4840e19e696185d3960e7f" target="_blank" rel="noopener">Read the Notion page</a></p>
   </div>
 </dialog>
@@ -611,8 +655,9 @@
   <div class="lv__in">
     <header class="lv__head"><p class="level__tag">Game design · Game jam</p><h2 id="lv-maze-h">Maze Runner</h2><button class="lv__close" type="button" data-close aria-label="Close level">×</button></header>
     <p class="lv__lead">The jam’s theme: the player controls the environment, not the main character. I took a maze-chase idea and made you solve it by rotating the level, as a puzzle with a finish line, then raised the difficulty with invisible traps.</p>
-    <div class="lv__media lv__media--small"><img class="frame__img--pixel" src="assets/work/maze-runner.jpg" alt="Maze Runner title screen with Start and Exit buttons" loading="lazy" data-source="client" data-subject="Maze Runner title screen"></div>
-    <p class="lv__links"><a class="link" href="https://weema.notion.site/Maze-runner-44076567c151482a979ce57fa447e4df" target="_blank" rel="noopener">Read the Notion page and GDD</a></p>
+    <div class="lv__media lv__media--small"><img class="frame__img--pixel" width="347" height="164" src="assets/work/maze-runner.jpg" alt="Maze Runner title screen with Start and Exit buttons" loading="lazy" data-source="client" data-subject="Maze Runner title screen"></div>
+    <dl class="lv__facts"><div><dt>Made for</dt><dd>A game jam in March 2022, as NAN Studio, in Unity</dd></div><div><dt>What I worked on</dt><dd>Game mechanics, level design, technical design and UX, with the extra features kept in service of the rotation.</dd></div></dl>
+    <p class="lv__links"><a class="btn btn--secondary" href="https://nan-studio.itch.io/maze-runner" target="_blank" rel="noopener">See it on itch.io</a> <a class="link" href="https://weema.notion.site/Maze-runner-44076567c151482a979ce57fa447e4df" target="_blank" rel="noopener">Read the Notion page and GDD</a></p>
   </div>
 </dialog>
 
@@ -620,6 +665,12 @@
   <div class="lv__in">
     <header class="lv__head"><p class="level__tag">Deconstruct · 2021</p><h2 id="lv-gwbw-h">Gods Will Be Watching study</h2><button class="lv__close" type="button" data-close aria-label="Close level">×</button></header>
     <p class="lv__lead">My first game deconstruction: a single-player point-and-click adventure set in one scene. Written for the Agate Game Development Bootcamp in late 2021.</p>
+    <ul class="lv__rows">
+      <li><b>The goal.</b> Keep the camp alive and repair the radio in under 40 days.</li>
+      <li><b>Too few actions.</b> You get five a day at most, and fewer as people die or fall ill. Feeding, healing, guarding and repairing all compete for them.</li>
+      <li><b>One screen, twelve choices.</b> The whole level is six characters and six objects, and every action bends the story.</li>
+      <li><b>My verdict.</b> The core loop and retention are strong: failing makes you want another try, and the game over screen gives a tip for it. I would add co-op and a leaderboard.</li>
+    </ul>
     <p>Taking it apart taught me how a GDD is built and gave me another way to look at a game.</p>
     <p class="lv__links"><a class="btn btn--secondary" href="https://weema.notion.site/Game-Deconstruction-39003ff5c5f549408d7a4cde318fcdd6" target="_blank" rel="noopener">Read the deconstruction</a> <a class="link" href="https://weema.notion.site/Gods-Will-be-Watching-46a079ad05254ff682a24e7bc5e82ce5" target="_blank" rel="noopener">Read the Notion page</a></p>
   </div>

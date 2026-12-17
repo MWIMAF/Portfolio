@@ -279,6 +279,51 @@ html[data-view="cv"] #cv { display: block !important; }
 @media (max-width: 1023px) { .hero--product .hero__stage { aspect-ratio: auto; } .player { position: relative; inset: auto; } }
 @media (max-width: 639px) { .lv__head h2 { font-size: 26px; } .lv__lead { font-size: var(--t-body); } }
 
+/* level select takes the height its cards need: ten projects do not fit a fixed two screens, and the
+   last row used to run over the next section */
+main > #levels.g2 { height: auto; min-height: 0; }
+main > #levels.g2 > .wrap { display: flex; flex-direction: column; height: auto; row-gap: var(--card-gap); }
+main > #levels.g2 > .wrap > *, main > #levels.g2 > .wrap > .group > .grid:last-child { flex: none; min-height: auto; margin-block: 0; }
+
+/* the kit's panel min-height (264px and up) overrode the heights set above, so the six small cards were
+   as tall as the main ones */
+.level .panel { min-height: 0; margin-top: 0; flex: none; }
+.level__meta { align-items: baseline; }
+.level--sm .frame__img { object-position: 50% 30%; }
+/* the type tile keeps the page's dark ground: the kit's sage put gold text on a pale green */
+html .levels .level .panel.panel--type:not([data-fx]) { background: var(--bg); }
+
+/* the player card sets the stage's height: pinned to the stage, its last lines were cut on laptop screens */
+@media (min-width: 1024px) {
+  main > .hero--product { height: auto; min-height: 100vh; min-height: 100svh; }
+  .hero--product > .wrap { height: auto; }
+  .hero--product .player { position: relative; inset: auto; }
+}
+
+/* the newest game leads level select: one full-width card, the whole 16:9 screen beside its text */
+.level--wide { grid-column: 1 / -1; display: grid; grid-template-columns: 7fr 5fr; align-items: center; gap: var(--s-5); padding: var(--s-3); }
+.level--wide .panel { height: auto; aspect-ratio: 16 / 9; margin: 0; }
+.level__body { display: grid; gap: var(--s-3); }
+.level--wide .level__title { font-size: var(--t-h2); line-height: 1.08; }
+.level--wide .level__line { max-width: 44ch; }
+@media (max-width: 1023px) {
+  .levels--top .level.span-4:nth-child(3) { grid-column: auto / span 6; }
+  .levels--top .level.span-4:nth-child(4) { grid-column: 1 / -1; }
+  .level--wide { grid-template-columns: 1fr; gap: var(--s-4); padding-bottom: var(--s-5); }
+}
+@media (max-width: 639px) {
+  .levels--top .level.span-4:nth-child(3) { grid-column: 1 / -1; }
+  .level--wide .level__title { font-size: 26px; }
+}
+
+/* recruiter view: each project opens its level view; on paper it is plain text */
+.cv__projects { list-style: none; padding: 0; gap: 0; }
+.cv__projects li { border-bottom: 1px solid var(--line); }
+.cv__open { display: block; width: 100%; min-height: 44px; padding: var(--s-2) 0; background: none; border: 0; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.cv__open b { text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 4px; }
+.cv__open:hover b { color: var(--accent); text-decoration-color: currentColor; }
+@media print { .cv__open { min-height: 0; padding: 2px 0; } .cv__open b { text-decoration: none; } }
+
 /* palette: hunter green for dividers and selection, fern for tracks, palm leaf for the demo */
 .player__stats { background: var(--p-hunter); border-color: var(--p-hunter); }
 .xpbar, .xp-pill__bar { background: var(--p-fern); }
