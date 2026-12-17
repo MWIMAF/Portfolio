@@ -109,8 +109,11 @@ function selectQuest(tab, focus) {
   if (focus) tab.focus();
   earn('quest:' + tab.dataset.quest);
 }
+const scrollToEl = (el) => el.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+// on a narrow screen the panel sits under the whole list, so a tap has to bring it into view
+const questsStacked = () => $('.quests__panels').getBoundingClientRect().top >= $('.quests__list').getBoundingClientRect().bottom;
 tabs.forEach((t, i) => {
-  t.addEventListener('click', () => selectQuest(t));
+  t.addEventListener('click', () => { selectQuest(t); if (questsStacked()) scrollToEl($('.quests__panels')); });
   t.addEventListener('keydown', (e) => {
     const k = e.key;
     let n = null;
@@ -125,8 +128,8 @@ tabs.forEach((t, i) => {
 function gotoQuest(id) {
   const tab = $(`[data-quest="${id}"]`);
   if (!tab) return;
-  document.getElementById('quests').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
   selectQuest(tab);
+  scrollToEl(questsStacked() ? $('.quests__panels') : document.getElementById('quests'));
   setTimeout(() => tab.focus({ preventScroll: true }), 50);
 }
 
@@ -159,6 +162,8 @@ document.addEventListener('click', (e) => {
   }
   const q = e.target.closest('[data-goto-quest]');
   if (q) { e.preventDefault(); evidence(); gotoQuest(q.dataset.gotoQuest); return; }
+  // the recruiter view hides the sections the menu points to: go back to the game view, then follow the link
+  if (root.dataset.view === 'cv' && e.target.closest('.nav__links a[href^="#"]')) setView(false, true);
   const sk = e.target.closest('[data-skill]');
   if (sk) {
     const node = document.getElementById('sk-' + sk.dataset.skill);
@@ -176,7 +181,7 @@ function evidence() {
 function setView(cv, keepScroll) {
   if (cv) root.dataset.view = 'cv'; else delete root.dataset.view;
   $('#cv').hidden = !cv;
-  $$('[data-view-toggle]').forEach((b) => b.setAttribute('aria-pressed', cv));
+  $$('[data-view-toggle][aria-pressed]').forEach((b) => b.setAttribute('aria-pressed', cv));
   $$('.view-toggle').forEach((b) => { b.textContent = cv ? 'Game view' : 'Recruiter view'; });
   try { localStorage.setItem('wima-view', cv ? 'cv' : 'game'); } catch {}
   if (!keepScroll) { window.scrollTo(0, 0); if (cv) $('#cv-h')?.focus({ preventScroll: true }); }
