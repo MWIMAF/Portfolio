@@ -186,11 +186,11 @@
 .branch__head { margin: 0 0 var(--s-4); font-size: var(--t-card); display: flex; justify-content: space-between; }
 .branch__head--sub { margin-top: var(--s-6); }
 .nodes { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-2); }
-.node { display: grid; gap: var(--s-1); padding: var(--s-2) 0 var(--s-2) var(--s-4); border-left: 1px solid var(--line-strong); position: relative; }
+.node { display: grid; align-content: start; gap: var(--s-1); padding: var(--s-2) 0 var(--s-2) var(--s-4); border-left: 1px solid var(--line-strong); position: relative; }
 .node::before { content: ""; position: absolute; left: -4px; top: 15px; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
 .node__name { font-weight: 500; }
 .node__ev { display: flex; flex-wrap: wrap; gap: var(--s-1) var(--s-3); }
-.node__ev :is(a, button) { background: none; border: 0; padding: 0; min-height: 28px; font: 400 var(--t-small)/1.4 var(--font-text); color: var(--muted); cursor: pointer; text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 3px; }
+.node__ev :is(a, button) { display: inline-flex; align-items: center; background: none; border: 0; padding: 0; min-height: 28px; font: 400 var(--t-small)/1.4 var(--font-text); color: var(--muted); cursor: pointer; text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 3px; }
 .node__ev :is(a, button):hover { color: var(--accent); text-decoration-color: currentColor; }
 .node.is-flash { background: color-mix(in srgb, var(--accent) 14%, transparent); }
 @media (max-width: 1023px) { .tree .branch.span-3 { grid-column: auto / span 6; } }
@@ -208,6 +208,7 @@
 @media (max-width: 1023px) { .research > .span-6 { grid-column: 1 / -1; } .research__panel { min-height: 300px; } }
 
 /* ------------------------------------------------------------- footer */
+.footer__btn, .footer__col li a { display: inline-flex; align-items: center; min-height: 28px; }
 .footer__btn { background: none; border: 0; padding: 0; font: inherit; color: inherit; cursor: pointer; }
 
 /* ------------------------------------------------------------- recruiter view */
@@ -216,13 +217,13 @@
 .cv__bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--s-4); padding-bottom: var(--s-5); border-bottom: 1px solid var(--line); }
 .cv__bar p { margin: 0; }
 .cv__head { display: grid; gap: var(--s-2); }
-.cv__head h2 { margin: 0; font-size: var(--t-h2); }
+.cv__head h1 { margin: 0; font-size: var(--t-h2); }
 .cv__head p { margin: 0; }
 .cv__role { color: var(--accent); font-weight: 500; font-size: var(--t-lead); }
 .cv__block { display: grid; gap: var(--s-4); }
-.cv__block h3 { margin: 0; font-size: var(--t-card); color: var(--accent); }
+.cv__block h2 { margin: 0; font-size: var(--t-card); color: var(--accent); }
 .cv__block p { margin: 0; line-height: 1.6; }
-.cv__job h4 { margin: 0; font-size: var(--t-body); font-weight: 500; }
+.cv__job h3 { margin: 0; font: 500 var(--t-body)/1.6 var(--font-text); font-stretch: normal; font-variation-settings: normal; letter-spacing: normal; }
 .cv__job p { margin: 2px 0 var(--s-2); font-size: var(--t-small); }
 .cv__job ul, .cv__projects { margin: 0; padding-left: 20px; line-height: 1.6; display: grid; gap: var(--s-1); }
 .cv__projects b, .cv__cols b { font-weight: 500; }
@@ -279,7 +280,7 @@ html[data-view="cv"] #cv { display: block !important; }
 @media (max-width: 1023px) { .hero--product .hero__stage { aspect-ratio: auto; } .player { position: relative; inset: auto; } }
 @media (max-width: 639px) { .lv__head h2 { font-size: 26px; } .lv__lead { font-size: var(--t-body); } }
 
-/* level select takes the height its cards need: ten projects do not fit a fixed two screens, and the
+/* level select takes the height its cards need: the projects do not fit a fixed two screens, and the
    last row used to run over the next section */
 main > #levels.g2 { height: auto; min-height: 0; }
 main > #levels.g2 > .wrap { display: flex; flex-direction: column; height: auto; row-gap: var(--card-gap); }
@@ -300,15 +301,17 @@ html .levels .level .panel.panel--type:not([data-fx]) { background: var(--bg); }
   .hero--product .player { position: relative; inset: auto; }
 }
 
-/* the newest game leads level select: one full-width card, the whole 16:9 screen beside its text */
+/* the newest games lead level select: full-width cards, the whole 16:9 screen beside the text,
+   the second one mirrored */
 .level--wide { grid-column: 1 / -1; display: grid; grid-template-columns: 7fr 5fr; align-items: center; gap: var(--s-5); padding: var(--s-3); }
 .level--wide .panel { height: auto; aspect-ratio: 16 / 9; margin: 0; }
 .level__body { display: grid; gap: var(--s-3); }
 .level--wide .level__title { font-size: var(--t-h2); line-height: 1.08; }
 .level--wide .level__line { max-width: 44ch; }
+@media (min-width: 1024px) { .level--flip { grid-template-columns: 5fr 7fr; } .level--flip .panel { order: 1; } }
 @media (max-width: 1023px) {
   .levels--top .level.span-4:nth-child(3) { grid-column: auto / span 6; }
-  .levels--top .level.span-4:nth-child(4) { grid-column: 1 / -1; }
+  .levels--top .level.span-4:nth-child(5) { grid-column: 1 / -1; }
   .level--wide { grid-template-columns: 1fr; gap: var(--s-4); padding-bottom: var(--s-5); }
 }
 @media (max-width: 639px) {
@@ -324,6 +327,10 @@ html .levels .level .panel.panel--type:not([data-fx]) { background: var(--bg); }
 .cv__open:hover b { color: var(--accent); text-decoration-color: currentColor; }
 @media print { .cv__open { min-height: 0; padding: 2px 0; } .cv__open b { text-decoration: none; } }
 
+.lv__credits { margin: 0; font-size: var(--t-small); line-height: 1.7; color: var(--muted); }
+.lv__credits a { color: inherit; text-underline-offset: 3px; }
+.lv__credits a:hover { color: var(--ink); }
+
 /* palette: hunter green for dividers and selection, fern for tracks, palm leaf for the demo */
 .player__stats { background: var(--p-hunter); border-color: var(--p-hunter); }
 .xpbar, .xp-pill__bar { background: var(--p-fern); }
@@ -332,3 +339,20 @@ html .levels .level .panel.panel--type:not([data-fx]) { background: var(--bg); }
 .level:hover { background: color-mix(in oklab, var(--p-hunter) 50%, var(--surface)); }
 .toy__bar { fill: var(--p-palm); opacity: .7; }
 .toy__bar.is-in { fill: var(--accent); opacity: 1; }
+
+/* text links carry no arrow: the underline already marks a link, and not every one goes forward */
+.link::after { content: none; }
+html:not([data-motion="off"]) .link { background-size: 0% 1px, 100% 1px; }
+html:not([data-motion="off"]) .link:is(:hover, :focus-visible) { background-size: 100% 1px, 100% 1px; }
+
+/* one gold button on the first screen: the hero has it, the bar keeps a quiet copy. On a narrow screen
+   the kit puts the plain button in the menu, so the bar holds only the name and the menu button */
+@media (max-width: 1023px) { .nav:not(.is-open) .nav__toggle { margin-left: auto; } }
+
+.nav__toggle, .nav__expand { cursor: pointer; }
+.quests__panels { scroll-margin-top: calc(var(--nav) + var(--s-4)); }
+
+/* 44px targets wherever a finger is the pointer */
+@media (max-width: 639px), (pointer: coarse) {
+  .chip, .nav__link, .nav__logo, .node__ev :is(a, button), .footer__btn, .footer__col li a, .lv__links .link { min-height: 44px; min-width: 44px; }
+}
