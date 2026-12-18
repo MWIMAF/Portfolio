@@ -13,7 +13,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://mwimaf.github.io/Portfolio/work/archive.html">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#161d14">
+<meta name="theme-color" content="#5f7162">
 <meta name="site-kind" content="gaming">
 <meta name="page-type" content="software">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -26,18 +26,21 @@
 <link rel="stylesheet" href="../css/site.css">
 <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
 </head>
-<body>
+<body class="has-rail">
 <header class="nav">
   <div class="wrap nav__bar">
     <a class="skip-link" href="#top">Skip to content</a>
-    <a class="nav__logo" href="../index.html"><span class="mark" data-mark="stack" aria-hidden="true"></span>Wima</a>
+    <a class="nav__logo" href="../index.html"><span class="mark" data-mark="stack" aria-hidden="true"></span>Wima<span class="side-only">Fathurrahman</span></a>
+    <div class="nav__id side-only"><p>Game designer for balancing and economy, at Level Up! (Agate).</p><p class="nav__place">Bandung, Indonesia</p></div>
     <nav class="nav__links" aria-label="Main">
-      <div class="nav__item"><a class="nav__link" href="../index.html#work" aria-current="page">Work</a></div>
-      <div class="nav__item"><a class="nav__link" href="../index.html#experience">Experience</a></div>
-      <div class="nav__item"><a class="nav__link" href="../index.html#about">About</a></div>
-      <div class="nav__item"><a class="nav__link" href="#contact">Contact</a></div>
+      <div class="nav__item"><a class="nav__link" href="../index.html#work"><span class="nav__n" aria-hidden="true">01</span>Work</a></div>
+      <div class="nav__item"><a class="nav__link" href="../index.html#projects" aria-current="page"><span class="nav__n" aria-hidden="true">02</span>More games</a></div>
+      <div class="nav__item"><a class="nav__link" href="../index.html#experience"><span class="nav__n" aria-hidden="true">03</span>Experience</a></div>
+      <div class="nav__item"><a class="nav__link" href="../index.html#about"><span class="nav__n" aria-hidden="true">04</span>About</a></div>
+      <div class="nav__item"><a class="nav__link" href="#contact"><span class="nav__n" aria-hidden="true">05</span>Contact</a></div>
     </nav>
-    <div class="nav__actions"><a class="btn btn--secondary" href="../assets/Muhammad-Wima-Fathurrahman-CV.pdf" target="_blank" rel="noopener">Download CV</a></div>
+    <div class="nav__cases side-only"><p>Projects</p><ul><li><a href="crowdbreaker-2.html">Crowdbreaker II</a></li><li><a href="jokers-rebellion.html">Joker’s Rebellion</a></li><li><a href="arcade-balancing.html">Arcade balancing</a></li><li><a href="gamification-research.html">Gamification research</a></li><li><a href="jejak-jakarta.html">Jejak Jakarta</a></li><li><a href="grind-pacing.html">Grind pacing research</a></li><li><a href="archive.html" aria-current="page">Project archive</a></li></ul></div>
+    <div class="nav__actions"><a class="btn btn--primary side-only" href="mailto:mwima213@gmail.com?subject=Hello%20Wima">Email Wima</a><a class="btn btn--secondary" href="../assets/Muhammad-Wima-Fathurrahman-CV.pdf" target="_blank" rel="noopener">Download CV</a></div>
     <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
       <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
     </button>
@@ -45,68 +48,53 @@
 </header>
 
 <main id="top">
-  <section class="hero hero--split hero--case" data-enter aria-labelledby="hero-h">
-    <div class="wrap"><div class="hero-text grid hero__grid">
-      <div class="hero__text span-6"><h1 id="hero-h">Project archive, newest first</h1><p class="hero__lead">Three games and one piece of research, from 2021 to 2026.</p>
-        <ul class="toc"><li><a href="#jejak-jakarta"><span>2026</span>Jejak Jakarta</a></li><li><a href="#abyss-sweeper"><span>2025 to 2026</span>Abyss Sweeper</a></li><li><a href="#grind-pacing"><span>2022</span>Grind pacing research</a></li><li><a href="#rwa-bhineda"><span>2021 to 2022</span>Rwa Bhineda</a></li></ul></div>
-      <div class="hero__media span-6 start-7"><img src="../assets/work/jejak-jakarta-home.jpg" width="1280" height="640" style="--ly-pos: 86% 50%" alt="Jejak Jakarta home screen: a rainy Jakarta street at night" fetchpriority="high"></div>
-    </div></div>
+<article class="proj">
+  <header class="proj__head" data-enter>
+    <a class="proj__back" href="../index.html#work"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M7.5 2.5 4 6l3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Back to work</a>
+    <p class="proj__meta"><strong>Project archive</strong> <span>2021 to 2026</span></p>
+    <h1>Project archive, newest first</h1>
+    <p class="proj__lead">Three games and one piece of research.</p>
+    
+    <dl class="proj__facts"><div><dt>Games</dt><dd>Jejak Jakarta, Abyss Sweeper and Rwa Bhineda</dd></div><div><dt>Research</dt><dd>Temtem and Pokémon</dd></div><div><dt>Years</dt><dd>2021 to 2026</dd></div></dl>
+  </header>
+  
+  <aside class="rail" aria-label="Project details">
+    <dl><div><dt>Games</dt><dd>Jejak Jakarta</dd><dd>Abyss Sweeper</dd><dd>Rwa Bhineda</dd></div><div><dt>Research</dt><dd>Temtem and Pokémon</dd></div><div><dt>Years</dt><dd>2021 to 2026</dd></div></dl>
+    <nav class="rail__toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#jejak-jakarta"><span aria-hidden="true">01</span>Jejak Jakarta</a></li><li><a href="#abyss-sweeper"><span aria-hidden="true">02</span>Abyss Sweeper</a></li><li><a href="#grind-pacing"><span aria-hidden="true">03</span>Grind pacing research</a></li><li><a href="#rwa-bhineda"><span aria-hidden="true">04</span>Rwa Bhineda</a></li></ol></nav>
+  </aside>
+
+  <section class="psec" id="jejak-jakarta" aria-labelledby="jejak-jakarta-h">
+    <p class="psec__label"><span>01</span>2026</p>
+    <h2 id="jejak-jakarta-h">Jejak Jakarta, a deduction party game</h2>
+    <div class="ptext"><p>A hidden-culprit game for 4 to 12 people, played on phones. Solo project, made with support from Claude.</p></div><div class="frame "><img src="../assets/work/jejak-jakarta-table.png" width="1280" height="720" loading="lazy" alt="A round in progress, in Indonesian: clue boards with one pinned answer each on the left, players’ tool and trace cards as photos on the right, and a discussion timer"></div><a class="link" href="jejak-jakarta.html">Read the Jejak Jakarta project and photo licences</a>
   </section>
 
-  <section class="section g2" id="jejak-jakarta" aria-labelledby="jejak-h">
-    <div class="wrap">
-      <div class="group">
-        <div class="section-head"><h2 id="jejak-h">Jejak Jakarta, a deduction party game</h2></div>
-        <div class="grid duo">
-          <div class="prose span-6"><p>4 to 12 people play on their own phones and argue out loud. One is the culprit. The forensic expert knows who did it and how, but may only answer by placing pins on clue boards. Everyone else has three rounds to name the person, tool and trace.</p><h3>Role</h3><p>Solo project, made with support from Claude. Dec 2026.</p><h3>Inspiration</h3><p>Inspired by the board game Deception: Murder in Hong Kong. It keeps the hidden-culprit idea and has its own name, setting, cards, clue boards, cases and surprises.</p></div>
-          <div class="duo__art span-6 start-7"><img src="../assets/work/jejak-jakarta-table.png" width="1280" height="720" loading="lazy" alt="A round in progress, in Indonesian: clue boards with one pinned answer each on the left, players’ tool and trace cards as photos on the right, and a discussion timer"></div>
-        </div>
-      </div>
-      <div class="group">
-        <ul class="points ">
-        <li><h3>Only the culprit chooses</h3><p>At first every player picked a tool and a trace. Now cards are dealt and only the culprit picks, so a case starts faster and on equal terms.</p></li>
-        <li><h3>Clues come before accusations</h3><p>Accusations open once the expert has pinned every board. Everyone but the expert gets one per case.</p></li>
-        <li><h3>A screen that keeps secrets</h3><p>Your role sits in a closed envelope until you tap it. Every card is the same size, so none stands out as a hint.</p></li>
-        <li><h3>Surprises and extra roles</h3><p>A blackout can hide a board. From seven players, the host can add an accomplice and a witness.</p></li>
-      </ul>
-        <p class="note">The game holds 180 photo cards, 40 clue boards, 30 cases and 6 surprises, all in Indonesian. It is built with Node.js and Socket.IO, on the room system from Undercover, my earlier word game. There is no permanent link yet: I host each session from my own computer.</p>
-        <details class="licences"><summary>Photo licences for the Jejak Jakarta screenshots</summary><p>Photos in these screenshots, cropped for the game: <a href="https://commons.wikimedia.org/wiki/File:Bundaran_HI_Transjakarta_BRT_Station.jpg" target="_blank" rel="noopener">RasyaAbhirama13</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Victor-Mousetrap.jpg" target="_blank" rel="noopener">Evan-Amos</a> (Public domain), <a href="https://www.flickr.com/photos/49889671@N03/10057014465" target="_blank" rel="noopener">Didriks</a> (<a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>), <a href="https://www.flickr.com/photos/30264437@N02/4164263268" target="_blank" rel="noopener">Ivy Dawned</a> (<a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a>), <a href="https://www.flickr.com/photos/21051491@N02/7698343400" target="_blank" rel="noopener">qubodup</a> (<a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0</a>), <a href="https://www.flickr.com/photos/85546319@N04/15938417431" target="_blank" rel="noopener">Menswear Market</a> (<a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>), <a href="https://www.flickr.com/photos/17868205@N00/5772123750" target="_blank" rel="noopener">Phalinn Ooi</a> (<a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>), <a href="https://www.flickr.com/photos/8790226@N06/7111353835" target="_blank" rel="noopener">karen horton</a> (<a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>), <a href="https://www.flickr.com/photos/98627683@N00/460307409" target="_blank" rel="noopener">bochalla</a> (<a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a>), <a href="https://www.flickr.com/photos/116745893@N02/12464385894" target="_blank" rel="noopener">SSC-Aviation</a> (<a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a>), <a href="https://www.flickr.com/photos/87894456@N02/15222956254" target="_blank" rel="noopener">Indo Magic</a> (<a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>), <a href="https://www.flickr.com/photos/25636851@N03/50645105808" target="_blank" rel="noopener">ShebleyCL</a> (<a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>), <a href="https://www.flickr.com/photos/92546124@N00/1980455755" target="_blank" rel="noopener">Enygmatic-Halycon</a> (<a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a>), <a href="https://www.flickr.com/photos/33144596@N00/5152423193" target="_blank" rel="noopener">libookperson</a> (<a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>), <a href="https://www.flickr.com/photos/26344495@N05/48923378392" target="_blank" rel="noopener">Ivan Radic</a> (<a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>), <a href="https://www.flickr.com/photos/99568934@N08/27540342072" target="_blank" rel="noopener">J.Harpy</a> (<a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>), <a href="https://www.flickr.com/photos/60944636@N00/41485368352" target="_blank" rel="noopener">el cajon yacht club</a> (<a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>).</p></details>
-      </div>
-    </div>
+  <section class="psec" id="abyss-sweeper" aria-labelledby="abyss-sweeper-h">
+    <p class="psec__label"><span>02</span>2025 to 2026</p>
+    <h2 id="abyss-sweeper-h">Abyss Sweeper, deep‑sea minesweeping</h2>
+    <div class="ptext"><p>You are hired as a naval minesweeper and sent to sweep mines deep in the abyssal zone. Survive and dive deeper, and you can go home to your family.</p></div><div class="frame frame--inset frame--tall"><img src="../assets/work/abyss-sweeper.jpg" width="899" height="1008" loading="lazy" alt="In-game briefing mail on a green terminal: sweep old mines, log weird stuff, keep the sub afloat"></div><ul class="points">
+      <li><h3>Role</h3><p>Freelance game designer at Kumagema, Jul 2025 to Jan 2026.</p></li>
+      <li><h3>What I did</h3><p>Showed the game, collected feedback and changed the design, the same playtest loop as Joker’s Rebellion.</p></li>
+    </ul><div class="btn-row"><a class="btn btn--secondary" href="https://fishycrustysocks.itch.io/abysssweeper" target="_blank" rel="noopener">Play Abyss Sweeper</a></div>
   </section>
 
-  <section class="section" id="abyss-sweeper" aria-labelledby="abyss-h">
-    <div class="wrap">
-      <div class="section-head"><h2 id="abyss-h">Abyss Sweeper, deep‑sea minesweeping</h2></div>
-      <div class="grid duo">
-        <div class="prose span-6"><p>You are hired as a naval minesweeper and sent to sweep mines deep in the abyssal zone. Survive and dive deeper, and you can go home to your family.</p><h3>Role</h3><p>Freelance game designer at Kumagema, Jul 2025 to Jan 2026.</p><h3>What I did</h3><p>Showed the game, collected feedback and changed the design, the same playtest loop as Joker’s Rebellion.</p>
-        <div class="btn-row"><a class="btn btn--secondary" href="https://fishycrustysocks.itch.io/abysssweeper" target="_blank" rel="noopener">Play Abyss Sweeper</a></div></div>
-        <div class="duo__art duo__art--fill span-6 start-7"><img src="../assets/work/abyss-sweeper.jpg" width="899" height="1008" style="object-position: 50% 12%" loading="lazy" alt="In-game briefing mail on a green terminal: sweep old mines, log weird stuff, keep the sub afloat"></div>
-      </div>
-    </div>
+  <section class="psec" id="grind-pacing" aria-labelledby="grind-pacing-h">
+    <p class="psec__label"><span>03</span>2022</p>
+    <h2 id="grind-pacing-h">Grind pacing research, Temtem and Pokémon</h2>
+    <div class="ptext"><p>Temtem needs slightly less experience than Pokémon, yet the grind feels slower. Its evolutions take longer and change less, so the reward does not match the grind.</p></div><div class="exp " role="img" aria-label="Experience to level 100: Temtem 1,000,000, Charmander 1,059,860"><p class="chart-card__t">Experience to level 100</p><div class="exp__row"><span>Temtem</span><i style="--v:0.944"></i><b>1,000,000</b></div><div class="exp__row"><span>Charmander</span><i class="is-b" style="--v:1.000"></i><b>1,059,860</b></div></div><a class="link" href="grind-pacing.html">Read the full 2022 research</a>
   </section>
 
-  <section class="section" id="grind-pacing" aria-labelledby="grind-h">
-    <div class="wrap">
-      <div class="section-head"><h2 id="grind-h">Grind pacing research, Temtem and Pokémon</h2></div>
-      <div class="grid grind">
-        <div class="span-6"><div class="exp" role="img" aria-label="Experience to level 100: Temtem 1,000,000, Charmander in Pokémon 1,640,000"><p class="chart-card__t">Experience to level 100</p><div class="exp__row"><span>Temtem</span><i style="--v:.61"></i><b>1,000,000</b></div><div class="exp__row"><span>Charmander</span><i class="is-b" style="--v:1"></i><b>1,640,000</b></div></div>
-          <p class="note">Temtem needs less experience, yet the grind feels slower. Pokémon’s second forms end up about 50 base-stat points ahead and its third forms about 130.</p></div>
-        <div class="prose span-6 start-7"><h3>The answer</h3><p>The reward does not match the grind. Pokémon asks for more experience but pays it back with a big jump in power. Temtem’s evolutions take longer and change less.</p><h3>What I would change in Temtem</h3><ul><li>Raise the base stats gained at each evolution.</li><li>Slow the stat growth per level, so evolving is the moment that counts.</li><li>Give each starter signature moves, a reason to keep levelling it.</li></ul><p><a class="link" href="https://weema.notion.site/Pokemon-Temtem-8123a5287f524350954a05b97431445d" target="_blank" rel="noopener">Read the 2022 research on Notion</a></p></div>
-      </div>
-    </div>
+  <section class="psec" id="rwa-bhineda" aria-labelledby="rwa-bhineda-h">
+    <p class="psec__label"><span>04</span>2021 to 2022</p>
+    <h2 id="rwa-bhineda-h">Rwa Bhineda, a Balinese board game</h2>
+    <div class="ptext"><p>You cross the board with a new movement mechanic, avoiding traps while facing the boss.</p></div><div class="frame frame--logo"><img src="../assets/work/rwa-bhineda.jpg" width="1600" height="900" loading="lazy" alt="Rwa Bhineda logo: The world of Balance"></div><ul class="points">
+      <li><h3>Why a board game</h3><p>It was my second game design, the team was new to game development and we had three months, October 2021 to January 2022, to build it in Unity.</p></li>
+      <li><h3>What I did</h3><p>Surveyed players, designed the board movement and checked every extra feature against the core one.</p></li>
+      <li><h3>From the programmer, Atthiya</h3><p>“the game balance is ok, core gameplay is good, the narrative is well, game mechanics is fine.” The team also cut some of the features I designed, because the programmers could not build them yet.</p></li>
+      <li><h3>If I designed it today</h3><p>I would make it a puzzle-platformer where you choose to travel above or below the ground. Collect every level’s objective and Leak, the boss, is easy to beat. You could also go straight to Leak after level one and struggle, as a challenge for speedrunners.</p></li>
+    </ul><div class="btn-row"><a class="btn btn--secondary" href="https://atthiyya.itch.io/17-rwa-bhineda" target="_blank" rel="noopener">See it on itch.io</a></div>
   </section>
-
-  <section class="section" id="rwa-bhineda" aria-labelledby="rwa-h">
-    <div class="wrap">
-      <div class="section-head"><h2 id="rwa-h">Rwa Bhineda, a Balinese board game</h2></div>
-      <div class="grid duo">
-        <div class="prose span-6"><p>You cross the board with a new movement mechanic, avoiding traps while facing the boss. My second game design, built in Unity from October 2021 to January 2022 with a team new to game development.</p><h3>What I did</h3><p>Surveyed players, designed the board movement and checked every extra feature against the core one.</p><h3>From the programmer, Atthiya</h3><p>“the game balance is ok, core gameplay is good, the narrative is well, game mechanics is fine.”</p>
-        <div class="btn-row"><a class="btn btn--secondary" href="https://atthiyya.itch.io/17-rwa-bhineda" target="_blank" rel="noopener">See it on itch.io</a><a class="link" href="https://weema.notion.site/Rwa-Bhineda-a35f3d8dff024ec285fc3095ba6fe3b1" target="_blank" rel="noopener">Read about Rwa Bhineda</a></div></div>
-        <div class="duo__art span-6 start-7"><img src="../assets/work/rwa-bhineda.jpg" class="is-trim" width="1600" height="900" loading="lazy" alt="Rwa Bhineda logo: The world of Balance"></div>
-      </div>
-    </div>
-  </section>
+</article>
 </main>
 
 <footer class="footer closing footer--dark" id="contact" aria-labelledby="close-h">
@@ -122,19 +110,21 @@
           <p class="footer__lede">Game designer for balancing and economy, Bandung, Indonesia.</p>
         </div>
         <div class="span-3 footer__col"><h3>Case studies</h3><ul>
-          <li><a href="arcade-balancing.html">Arcade balancing</a></li>
           <li><a href="crowdbreaker-2.html">Crowdbreaker II</a></li>
-          <li><a href="gamification-research.html">Gamification research</a></li>
-          <li><a href="jokers-rebellion.html">Joker’s Rebellion</a></li></ul></div>
-        <div class="span-3 footer__col"><h3>Elsewhere</h3><ul>
-          <li><a href="archive.html">Project archive</a></li>
-          <li><a href="https://weema.notion.site/Muhammad-Wima-Fathurrahman-c645863e1e1a4d1ca575c07941d4277c" target="_blank" rel="noopener">Notion portfolio</a></li></ul></div>
+          <li><a href="jokers-rebellion.html">Joker’s Rebellion</a></li>
+          <li><a href="arcade-balancing.html">Arcade balancing</a></li>
+          <li><a href="gamification-research.html">Gamification research</a></li></ul></div>
+        <div class="span-3 footer__col"><h3>More work</h3><ul>
+          <li><a href="jejak-jakarta.html">Jejak Jakarta</a></li>
+          <li><a href="grind-pacing.html">Grind pacing research</a></li>
+          <li><a href="archive.html">Project archive</a></li></ul></div>
       </div>
       <div class="footer__legal"><span>&copy; 2026 Muhammad Wima Fathurrahman</span><span>Game names and logos belong to their owners.</span></div>
     </div>
   </div>
 </footer>
 
+<script type="module" src="../js/nav.js"></script>
 <script type="module" src="../assets/system.js"></script>
 <script type="module" src="../assets/motion/motion.js"></script>
 <script type="module" src="../assets/layout/layout.js"></script>

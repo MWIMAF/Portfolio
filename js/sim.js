@@ -1,5 +1,5 @@
 // Home hero: 1,000 simulated players drop into a score curve, then rest.
-// Gold blocks landed inside the target range. Decorative, so the canvas is aria-hidden.
+// Light blocks landed inside the target range. Decorative, so the canvas is aria-hidden.
 const canvas = document.querySelector('[data-sim]');
 
 if (canvas) {
@@ -26,11 +26,11 @@ if (canvas) {
     ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
 
     // narrow screens: the words sit above the curve, so it is lower, centred and wider
-    narrow = width < 1024;
-    const spread = narrow ? 0.21 : 0.125;
+    narrow = !matchMedia('(min-width: 1024px)').matches;
+    const spread = narrow ? 0.21 : 0.115;
     size = Math.round(Math.sqrt((height * (narrow ? 0.34 : 0.6) * spread * width) / 480));
     const columns = Math.ceil(width / size);
-    const centre = columns * (narrow ? 0.5 : 0.75);
+    const centre = columns * (narrow ? 0.5 : 0.77);
     const sigma = columns * spread;
     const stacks = new Array(columns).fill(0);
     const random = seeded(7);
@@ -55,7 +55,7 @@ if (canvas) {
       const rest = height - (b.row + 1) * size;
       const from = narrow ? Math.min(rest, height * 0.6) : -size;
       ctx.globalAlpha = narrow ? Math.min(1, t * 3) : 1;
-      ctx.fillStyle = b.inRange ? '#c9ae55' : '#5d6b3b';
+      ctx.fillStyle = b.inRange ? '#d1c9c1' : '#83957f';
       ctx.fillRect(b.column * size, from + (rest - from) * t * t, size - 2, size - 2);
     }
   }
