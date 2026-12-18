@@ -45,24 +45,21 @@
 </header>
 
 <main id="top">
-  <section class="hero hero--split" data-enter aria-labelledby="hero-h">
-    <div class="wrap"><div class="hero-text grid hero__grid">
-      <div class="hero__text span-6">
-        <h1 id="hero-h">Wima Fathurrahman, game designer</h1>
-        <p class="hero__lead">I specialise in game balancing and economy design. I have worked at Level Up! (Agate) in Bandung since July 2024.</p>
-        <p class="hero__proof">I run 1,000+ Python simulations to set the numbers, and my gamification research was published at IHCI 2026.</p>
-        <div class="btn-row"><a class="btn btn--primary" href="work/arcade-balancing.html">See the balancing work<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div>
-      </div>
-      <div class="hero__media portrait span-6 start-7"><img src="assets/work/wima.png" width="512" height="442" alt="Pixel-art self-portrait of Wima in a blue cap and a dark blue jacket" fetchpriority="high"></div>
+  <section class="hero hero--sim" data-enter aria-labelledby="hero-h">
+    <canvas class="sim layer" data-sim aria-hidden="true"></canvas>
+    <div class="wrap"><div class="hero-text">
+      <h1 id="hero-h">Wima Fathurrahman, game designer</h1>
+      <p class="hero__lead">I specialise in game balancing and economy design. I have worked at Level Up! (Agate) in Bandung since July 2024.</p>
+      <p class="hero__proof">I run 1,000+ Python simulations to set the numbers, and my gamification research was published at IHCI 2026.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="work/arcade-balancing.html">See the balancing work<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div>
     </div></div>
   </section>
 
-  <section class="section" id="work" aria-labelledby="work-h">
+  <section class="section" id="work" style="--h: 2" aria-labelledby="work-h">
     <div class="wrap">
       <div class="section-head"><h2 id="work-h">Featured work</h2></div>
       <ul class="work fill">
-        <li><a class="lead" href="work/arcade-balancing.html">
-          <div class="lead__art"><p class="chart-card__t">Weight of a win, out of 25</p><div class="weights" role="img" aria-label="Weight of a win by game, out of 25: Texas Hold’em 21, 8 Ball Pool 20, Solitaire 20, UNO 17, Ludo 17, Bubble Shooter 16, Snake 13, Bingo 12, Block Blast 9.">
+        <li><a class="tile" href="work/arcade-balancing.html"><div class="tile__art is-chart"><p class="tile__t">Weight of a win, out of 25</p><div class="weights" role="img" aria-label="Weight of a win by game, out of 25: Texas Hold’em 21, 8 Ball Pool 20, Solitaire 20, UNO 17, Ludo 17, Bubble Shooter 16, Snake 13, Bingo 12, Block Blast 9.">
             <div class="weights__row is-top"><span>Texas Hold’em</span><i style="--v:0.84"></i><b>21</b></div>
             <div class="weights__row"><span>8 Ball Pool</span><i style="--v:0.8"></i><b>20</b></div>
             <div class="weights__row"><span>Solitaire</span><i style="--v:0.8"></i><b>20</b></div>
@@ -72,23 +69,10 @@
             <div class="weights__row"><span>Snake</span><i style="--v:0.52"></i><b>13</b></div>
             <div class="weights__row"><span>Bingo</span><i style="--v:0.48"></i><b>12</b></div>
             <div class="weights__row"><span>Block Blast</span><i style="--v:0.36"></i><b>9</b></div>
-          </div></div>
-          <div class="work__text"><h3>Arcade balancing</h3><p class="meta">2024 to now. Game designer at Level Up!</p><p>Scores across seven Akedo games stay inside a specified range. Five Vidio Arcade games are tuned for a fair return to player.</p></div>
-        </a></li>
-        <li><ul class="side">
-        <li><a class="item" href="work/crowdbreaker-2.html">
-          <div class="item__art"><img src="assets/work/crowdbreaker-fight-640.jpg" width="640" height="360" loading="lazy" alt="Crowdbreaker II boss fight on an isometric board"></div>
-          <div class="work__text"><h3>Crowdbreaker II</h3><p class="meta">2026. Solo project, made with support from Claude</p><p>Playable Windows tactics game where live chat votes on bosses.</p></div>
-        </a></li>
-        <li><a class="item" href="work/gamification-research.html">
-          <div class="item__art item__art--plain"><svg class="trio" viewBox="0 0 400 300" role="img" aria-label="Three overlapping circles, MDA, Octalysis and Hexad, meeting in one framework"><g class="trio__c"><circle cx="200" cy="108" r="84"/><circle cx="146" cy="196" r="84"/><circle cx="254" cy="196" r="84"/></g><circle class="trio__m" cx="200" cy="167" r="17"/><g class="trio__t"><text x="200" y="76">MDA</text><text x="112" y="228">Octalysis</text><text x="290" y="228">Hexad</text></g></svg></div>
-          <div class="work__text"><h3>Gamification research</h3><p class="meta">2023 to 2026. Researcher and first-listed author</p><p>Published at IHCI 2026. An earlier test raised ease of use and usefulness.</p></div>
-        </a></li>
-        <li><a class="item" href="work/jokers-rebellion.html">
-          <div class="item__art"><img src="assets/work/jokers-rebellion-640.jpg" width="640" height="450" loading="lazy" alt="Card tiles linked into a straight flush on a hex board"></div>
-          <div class="work__text"><h3>Joker’s Rebellion</h3><p class="meta">2025 to 2026. Freelance game designer, Kumagema</p><p>Poker tower defence, shipped on itch.io.</p></div>
-        </a></li>
-        </ul></li>
+          </div></div><div class="tile__text"><h3>Arcade balancing</h3><p class="meta">2024 to now. Game designer at Level Up!</p><p class="tile__line">Scores across seven Akedo games stay inside a specified range. Five Vidio Arcade games are tuned for a fair return to player.</p></div></a></li>
+        <li><a class="tile" href="work/crowdbreaker-2.html"><div class="tile__art is-board"><img src="assets/work/crowdbreaker-fight.png" srcset="assets/work/crowdbreaker-fight-640.jpg 640w, assets/work/crowdbreaker-fight.png 1280w" sizes="(max-width: 1023px) 92vw, 58vw" width="1280" height="720" loading="lazy" alt="Crowdbreaker II boss fight on an isometric board"></div><div class="tile__text"><h3>Crowdbreaker II</h3><p class="meta">2026. Solo project, made with support from Claude</p><p class="tile__line">Playable Windows tactics game where live chat votes on bosses.</p></div></a></li>
+        <li><a class="tile" href="work/jokers-rebellion.html"><div class="tile__art is-cards"><img src="assets/work/jokers-rebellion.jpg" srcset="assets/work/jokers-rebellion-640.jpg 640w, assets/work/jokers-rebellion.jpg 794w" sizes="(max-width: 1023px) 92vw, 58vw" width="794" height="558" loading="lazy" alt="Card tiles linked into a straight flush on a hex board"></div><div class="tile__text"><h3>Joker’s Rebellion</h3><p class="meta">2025 to 2026. Freelance game designer, Kumagema</p><p class="tile__line">Poker tower defence, shipped on itch.io.</p></div></a></li>
+        <li><a class="tile" href="work/gamification-research.html"><div class="tile__art is-trio"><svg class="trio" viewBox="56 18 288 268" role="img" aria-label="Three overlapping circles, MDA, Octalysis and Hexad, meeting in one framework"><g class="trio__c"><circle cx="200" cy="108" r="84"/><circle cx="146" cy="196" r="84"/><circle cx="254" cy="196" r="84"/></g><circle class="trio__m" cx="200" cy="167" r="17"/><g class="trio__t"><text x="200" y="76">MDA</text><text x="112" y="228">Octalysis</text><text x="290" y="228">Hexad</text></g></svg></div><div class="tile__text"><h3>Gamification research</h3><p class="meta">2023 to 2026. Researcher and first-listed author</p><p class="tile__line">Published at IHCI 2026. An earlier test raised ease of use and usefulness.</p></div></a></li>
       </ul>
     </div>
   </section>
@@ -96,16 +80,16 @@
   <section class="section" id="projects" aria-labelledby="projects-h">
     <div class="wrap">
       <div class="section-head"><h2 id="projects-h">More games and research by year</h2></div>
-      <ul class="archive">
-        <li><a href="work/archive.html#jejak-jakarta"><span class="archive__art"><img src="assets/work/jejak-jakarta-table-640.jpg" width="640" height="360" alt="" loading="lazy"></span><span class="archive__text"><span class="archive__name">Jejak Jakarta</span><span class="archive__year">2026</span><span class="archive__line">A hidden-culprit party game for 4 to 12 people, played on phones.</span></span></a></li>
-        <li><a href="work/archive.html#abyss-sweeper"><span class="archive__art"><img src="assets/work/abyss-sweeper-640.jpg" width="640" height="718" alt="" loading="lazy"></span><span class="archive__text"><span class="archive__name">Abyss Sweeper</span><span class="archive__year">2025 to 2026</span><span class="archive__line">Deep-sea minesweeping, shipped on itch.io with Kumagema.</span></span></a></li>
-        <li><a href="work/archive.html#grind-pacing"><span class="archive__art"><svg class="mini" viewBox="0 0 200 160" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><rect x="16" y="38" width="103" height="34" rx="3"/><rect class="is-b" x="16" y="88" width="168" height="34" rx="3"/></svg></span><span class="archive__text"><span class="archive__name">Grind pacing research</span><span class="archive__year">2022</span><span class="archive__line">Why Temtem feels harder to grind than Pokémon, worked out from the numbers.</span></span></a></li>
-        <li><a href="work/archive.html#rwa-bhineda"><span class="archive__art"><img class="is-logo" src="assets/work/rwa-bhineda-640.jpg" width="640" height="360" alt="" loading="lazy"></span><span class="archive__text"><span class="archive__name">Rwa Bhineda</span><span class="archive__year">2021 to 2022</span><span class="archive__line">A board game rooted in Balinese culture, built in three months.</span></span></a></li>
+      <ul class="archive fill">
+        <li><a href="work/archive.html#jejak-jakarta"><span class="archive__art"><img src="assets/work/jejak-jakarta-table-640.jpg" width="640" height="360" alt="" loading="lazy"></span><span class="archive__text"><span class="archive__year">2026</span><span class="archive__name">Jejak Jakarta</span><span class="archive__line">A hidden-culprit party game for 4 to 12 people, played on phones.</span></span></a></li>
+        <li><a href="work/archive.html#abyss-sweeper"><span class="archive__art"><img src="assets/work/abyss-sweeper-640.jpg" width="640" height="718" alt="" loading="lazy"></span><span class="archive__text"><span class="archive__year">2025 to 2026</span><span class="archive__name">Abyss Sweeper</span><span class="archive__line">Deep-sea minesweeping, shipped on itch.io with Kumagema.</span></span></a></li>
+        <li><a href="work/archive.html#grind-pacing"><span class="archive__art"><svg class="mini" viewBox="0 0 200 160" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><rect x="16" y="38" width="103" height="34" rx="3"/><rect class="is-b" x="16" y="88" width="168" height="34" rx="3"/></svg></span><span class="archive__text"><span class="archive__year">2022</span><span class="archive__name">Grind pacing research</span><span class="archive__line">Why Temtem feels harder to grind than Pokémon, worked out from the numbers.</span></span></a></li>
+        <li><a href="work/archive.html#rwa-bhineda"><span class="archive__art"><img class="is-logo" src="assets/work/rwa-bhineda-640.jpg" width="640" height="360" alt="" loading="lazy"></span><span class="archive__text"><span class="archive__year">2021 to 2022</span><span class="archive__name">Rwa Bhineda</span><span class="archive__line">A board game rooted in Balinese culture, built in three months.</span></span></a></li>
       </ul>
     </div>
   </section>
 
-  <section class="section" id="experience" aria-labelledby="experience-h">
+  <section class="section ground-inverse" id="experience" aria-labelledby="experience-h">
     <div class="wrap">
       <div class="section-head"><h2 id="experience-h">Game design experience</h2></div>
       <div class="career">
@@ -130,10 +114,11 @@
     <div class="wrap">
       <div class="section-head"><h2 id="about-h">Most games are beautifully disguised math problems</h2><p>I enjoy tuning the numbers that keep players coming back.</p></div>
       <div class="grid about">
-        <div class="span-6"><h3>University education</h3>
+        <div class="about__me span-4"><img src="assets/work/wima.png" width="512" height="442" loading="lazy" alt="Pixel-art self-portrait of Wima in a blue cap and a dark blue jacket"></div>
+        <div class="span-4"><h3>University education</h3>
           <dl class="edu"><div><dt>Bandung Institute of Technology (ITB)</dt><dd>Graduate School of Electrical Engineering and Informatics, 2024 to 2026. GPA 3.47. Studied game theory.</dd></div>
           <div><dt>Telkom University</dt><dd>Undergraduate in Informatics, 2019 to 2023. GPA 3.71.</dd></div></dl></div>
-        <div class="span-6 start-7"><h3>Game design skills</h3>
+        <div class="span-4"><h3>Game design skills</h3>
           <dl class="edu edu--skills"><div><dt>Design</dt><dd>Balancing, game economy, systems and mechanics, difficulty scaling, level design, player flow and 3C, gamification, pitch documents</dd></div>
           <div><dt>Frameworks</dt><dd>MDA, Octalysis, Hexad, ARCS</dd></div>
           <div><dt>Tools</dt><dd>Python simulations, spreadsheets, Unity, Unreal Engine</dd></div>
@@ -172,5 +157,6 @@
 <script type="module" src="assets/system.js"></script>
 <script type="module" src="assets/motion/motion.js"></script>
 <script type="module" src="assets/layout/layout.js"></script>
+<script type="module" src="js/sim.js"></script>
 </body>
 </html>
