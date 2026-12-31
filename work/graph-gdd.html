@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en" data-type="software" data-radius="soft" data-buttons="solid" data-tone="dark" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Graph GDD: a game design document you read as a map, by Wima Fathurrahman</title>
+<meta name="description" content="A free browser tool that shows a game design document as a map, so you can see what to recheck before you change a mechanic.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Graph GDD: a game design document you read as a map, by Wima Fathurrahman">
+<meta property="og:description" content="A free browser tool that shows a game design document as a map, so you can see what to recheck before you change a mechanic.">
+<meta property="og:url" content="https://mwimaf.github.io/Portfolio/work/graph-gdd.html">
+<meta property="og:image" content="https://mwimaf.github.io/Portfolio/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://mwimaf.github.io/Portfolio/work/graph-gdd.html">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#5f7162">
+<meta name="site-kind" content="gaming">
+<meta name="page-type" content="software">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400..700&family=Figtree:wght@400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/system.css">
+<link rel="stylesheet" href="../assets/ui/cards.css">
+<link rel="stylesheet" href="../assets/motion/motion.css">
+<link rel="stylesheet" href="../assets/layout/layout.css">
+<link rel="stylesheet" href="../css/site.css">
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+</head>
+<body class="has-rail">
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Skip to content</a>
+    <a class="nav__logo" href="../index.html"><span class="mark" data-mark="stack" aria-hidden="true"></span>Wima<span class="side-only">Fathurrahman</span></a>
+    <div class="nav__id side-only"><p>Game designer for balancing and economy, at Level Up! (Agate).</p><p class="nav__place">Bandung, Indonesia</p></div>
+    <nav class="nav__links" aria-label="Main">
+      <div class="nav__item"><a class="nav__link" href="../index.html#work" aria-current="page"><span class="nav__n" aria-hidden="true">01</span>Work</a></div>
+      <div class="nav__item"><a class="nav__link" href="../index.html#projects"><span class="nav__n" aria-hidden="true">02</span>More games</a></div>
+      <div class="nav__item"><a class="nav__link" href="../index.html#experience"><span class="nav__n" aria-hidden="true">03</span>Experience</a></div>
+      <div class="nav__item"><a class="nav__link" href="../index.html#about"><span class="nav__n" aria-hidden="true">04</span>About</a></div>
+      <div class="nav__item"><a class="nav__link" href="#contact"><span class="nav__n" aria-hidden="true">05</span>Contact</a></div>
+    </nav>
+    <div class="nav__cases side-only"><p>Projects</p><ul><li><a href="crowdbreaker-2.html">Crowdbreaker II</a></li><li><a href="graph-gdd.html" aria-current="page">Graph GDD</a></li><li><a href="arcade-balancing.html">Arcade balancing</a></li><li><a href="gamification-research.html">Gamification research</a></li><li><a href="jejak-jakarta.html">Jejak Jakarta</a></li><li><a href="jokers-rebellion.html">Joker’s Rebellion</a></li><li><a href="grind-pacing.html">Grind pacing research</a></li><li><a href="archive.html">Project archive</a></li></ul></div>
+    <div class="nav__actions"><a class="btn btn--primary side-only" href="mailto:mwima213@gmail.com?subject=Hello%20Wima">Email Wima</a><a class="btn btn--secondary" href="../assets/Muhammad-Wima-Fathurrahman-CV.pdf" target="_blank" rel="noopener">Download CV</a></div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+<article class="proj">
+  <header class="proj__head" data-enter>
+    <a class="proj__back" href="../index.html#work"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M7.5 2.5 4 6l3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Back to work</a>
+    <p class="proj__meta"><strong>Graph GDD</strong> <span>Solo project, 2026 to 2027</span></p>
+    <h1>Graph GDD, a design document as a map</h1>
+    <p class="proj__lead">Select a mechanic to see what it affects and what to recheck if you change it. It is free and runs in your browser.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="https://mwimaf.github.io/graph-gdd/#/simple/page/clear" target="_blank" rel="noopener">Open the example map</a></div>
+    <dl class="proj__facts"><div><dt>Role</dt><dd>Solo project, designed by me and built with Claude</dd></div><div><dt>Made for</dt><dd>Game designers and the programmers they work with</dd></div><div><dt>Status</dt><dd>Live prototype, best on a computer</dd></div></dl>
+  </header>
+  <div class="frame frame--lead "><img src="../assets/work/graph-gdd-map.jpg" width="1600" height="1000" alt="A simple match-3 as a map: Clear is selected, red lines show what it touches, and a panel lists what to recheck" fetchpriority="high"></div>
+  <aside class="rail" aria-label="Project details">
+    <dl><div class="rail__dup"><dt>Project</dt><dd>Graph GDD</dd></div><div><dt>Disciplines</dt><dd>Game design documents</dd><dd>Tool design</dd><dd>UX</dd></div><div><dt>Tools</dt><dd>HTML and JavaScript</dd><dd>Python</dd><dd>Claude</dd></div><div><dt>Platform</dt><dd>Web browser</dd></div><div class="rail__dup"><dt>Role</dt><dd>Solo project</dd></div><div><dt>Year</dt><dd>Dec 2026 to Jan 2027</dd></div></dl>
+    <nav class="rail__toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#problem"><span aria-hidden="true">01</span>The problem</a></li><li><a href="#links"><span aria-hidden="true">02</span>Link words</a></li><li><a href="#decisions"><span aria-hidden="true">03</span>Design decisions</a></li><li><a href="#scale"><span aria-hidden="true">04</span>Bigger example</a></li><li><a href="#status"><span aria-hidden="true">05</span>Status</a></li></ol></nav>
+  </aside>
+
+  <section class="psec" id="problem" aria-labelledby="problem-h">
+    <p class="psec__label"><span>01</span>The problem</p>
+    <h2 id="problem-h">What else breaks if I change this mechanic?</h2>
+    <div class="ptext"><p>A normal game design document is bad at answering that. The answer is spread over many pages, or it is in one designer’s head.</p><p>In Graph GDD every mechanic is a box and every line says how one affects another. Select a box and you see its rules, what it touches, and what to recheck if you change it.</p></div>
+  </section>
+
+  <section class="psec" id="links" aria-labelledby="links-h">
+    <p class="psec__label"><span>02</span>Link words</p>
+    <h2 id="links-h">Seven words connect every mechanic</h2>
+    <div class="ptext"><p>A plain line between two boxes says little. Here each line carries one of seven words, and the tool uses them to work out which way a change travels.</p></div>
+    <dl class="features"><div><dt>triggers</dt><dd>Makes it start</dd></div><div><dt>creates</dt><dd>Produces it</dd></div><div><dt>consumes</dt><dd>Uses it up</dd></div><div><dt>modifies</dt><dd>Changes how it works, or its values</dd></div><div><dt>unlocks</dt><dd>Makes it available</dd></div><div><dt>limits</dt><dd>Restricts it</dd></div><div><dt>requires</dt><dd>Can’t work without it</dd></div></dl>
+  </section>
+
+  <section class="psec" id="decisions" aria-labelledby="decisions-h">
+    <p class="psec__label"><span>03</span>Design decisions</p>
+    <h2 id="decisions-h">Built for designers who don’t code</h2>
+    <ul class="cards cards--4">
+      <li class="pcard"><span class="pcard__icon"><img src="../assets/icons/ui-map-pin.svg" width="24" height="24" alt=""></span><div><h3>The map stays still</h3><p>In an early version the map moved with every selection, and I lost track of where I was. Now the whole map stays in place and only the highlight changes.</p></div></li>
+      <li class="pcard"><span class="pcard__icon"><img src="../assets/icons/ui-hand.svg" width="24" height="24" alt=""></span><div><h3>No code to learn</h3><p>You fill in boxes and drag lines between mechanics. Type @ to mention one, and renaming it later updates every mention.</p></div></li>
+      <li class="pcard"><span class="pcard__icon"><img src="../assets/icons/ui-file-input.svg" width="24" height="24" alt=""></span><div><h3>Start from what you have</h3><p>Begin empty, or import a GDD from Word, Markdown or text. A document can’t say how mechanics affect each other, so you draw the links yourself.</p></div></li>
+      <li class="pcard"><span class="pcard__icon"><img src="../assets/icons/ui-save.svg" width="24" height="24" alt=""></span><div><h3>One file to keep</h3><p>Saving gives you one file with your GDD and the tool inside. It works without internet, and your GDD is never uploaded.</p></div></li>
+    </ul>
+  </section>
+
+  <section class="psec" id="scale" aria-labelledby="scale-h">
+    <p class="psec__label"><span>04</span>Bigger example</p>
+    <h2 id="scale-h">A match-3 with 68 mechanics on one map</h2>
+    <div class="ptext"><p>I wrote two sample games to test the format: a simple match-3 with 12 mechanics, and an expanded one with 68 across 11 systems. Select “Level result” in the bigger one and it lists 14 others to recheck, from Lives to Season pass.</p><p>All numbers in the samples are placeholders.</p></div><div class="frame "><img src="../assets/work/graph-gdd-full.jpg" width="1600" height="1000" loading="lazy" alt="The expanded match-3 map: 11 systems of mechanics, with Level result selected and red lines to everything it touches"></div>
+  </section>
+
+  <section class="psec" id="status" aria-labelledby="status-h">
+    <p class="psec__label"><span>05</span>Status</p>
+    <h2 id="status-h">An early prototype, open for feedback</h2>
+    <div class="ptext"><p>It has not been used on a real project yet. Next I want to ask a designer who doesn’t code to add and connect a mechanic without help, and to compare how fast and accurately a programmer finds what breaks here and in a normal GDD.</p></div><div class="btn-row"><a class="btn btn--secondary" href="https://github.com/MWIMAF/graph-gdd" target="_blank" rel="noopener">See the guide and code on GitHub</a></div>
+  </section>
+</article>
+</main>
+
+<footer class="footer closing footer--dark" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--type">
+      <h2 id="close-h">Email me about a game design role</h2>
+      <a class="btn btn--primary btn--xl btn--wide" href="mailto:mwima213@gmail.com?subject=Hello%20Wima">Email Wima<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+    </div>
+    <div class="closing__links">
+      <div class="grid foot">
+        <div class="span-6 stack-4">
+          <a class="nav__logo" href="../index.html"><span class="mark" data-mark="stack" aria-hidden="true"></span>Wima Fathurrahman</a>
+          <p class="footer__lede">Game designer for balancing and economy, Bandung, Indonesia.</p>
+        </div>
+        <div class="span-3 footer__col"><h3>Case studies</h3><ul>
+          <li><a href="crowdbreaker-2.html">Crowdbreaker II</a></li>
+          <li><a href="graph-gdd.html">Graph GDD</a></li>
+          <li><a href="arcade-balancing.html">Arcade balancing</a></li>
+          <li><a href="gamification-research.html">Gamification research</a></li></ul></div>
+        <div class="span-3 footer__col"><h3>More work</h3><ul>
+          <li><a href="jejak-jakarta.html">Jejak Jakarta</a></li>
+          <li><a href="jokers-rebellion.html">Joker’s Rebellion</a></li>
+          <li><a href="grind-pacing.html">Grind pacing research</a></li>
+          <li><a href="archive.html">Project archive</a></li></ul></div>
+      </div>
+      <div class="footer__legal"><span>&copy; 2027 Muhammad Wima Fathurrahman</span><span>Game names and logos belong to their owners.</span></div>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="../js/nav.js"></script>
+<script type="module" src="../assets/system.js"></script>
+<script type="module" src="../assets/motion/motion.js"></script>
+<script type="module" src="../assets/layout/layout.js"></script>
+</body>
+</html>

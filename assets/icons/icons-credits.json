@@ -44,6 +44,17 @@
     "trademark": false
   },
   {
+    "file": "ui-file-input.svg",
+    "icon": "ui:file-input",
+    "name": "File Input",
+    "kind": "line",
+    "source": "@iconify-json/lucide@1.2.100",
+    "author": "Lucide Contributors",
+    "licence": "ISC",
+    "url": "https://github.com/lucide-icons/lucide",
+    "trademark": false
+  },
+  {
     "file": "ui-fingerprint-pattern.svg",
     "icon": "ui:fingerprint-pattern",
     "name": "Fingerprint",
@@ -135,6 +146,17 @@
     "file": "ui-puzzle.svg",
     "icon": "ui:puzzle",
     "name": "Puzzle",
+    "kind": "line",
+    "source": "@iconify-json/lucide@1.2.100",
+    "author": "Lucide Contributors",
+    "licence": "ISC",
+    "url": "https://github.com/lucide-icons/lucide",
+    "trademark": false
+  },
+  {
+    "file": "ui-save.svg",
+    "icon": "ui:save",
+    "name": "Save",
     "kind": "line",
     "source": "@iconify-json/lucide@1.2.100",
     "author": "Lucide Contributors",
